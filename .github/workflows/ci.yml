@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Windows, Python ${{ matrix.python }}
+    runs-on: windows-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    env:
+      DPAD_DRY_RUN: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+          architecture: x64
+      - name: Install the locked packages
+        run: 'python -m pip install --require-hashes --only-binary=:all: -r requirements-dev.txt'
+      - name: Check the PowerShell scripts parse in Windows PowerShell 5.1
+        shell: powershell
+        run: |
+          $bad = @()
+          foreach ($file in Get-ChildItem -Recurse -Filter *.ps1 | Where-Object FullName -notmatch '\\(node_modules|\.venv)\\') {
+            $errors = $null
+            [void][System.Management.Automation.Language.Parser]::ParseFile($file.FullName, [ref]$null, [ref]$errors)
+            foreach ($e in $errors) { $bad += "$($file.Name):$($e.Extent.StartLineNumber) $($e.Message)" }
+          }
+          if ($bad) { $bad; exit 1 }
+      - name: Tests
+        run: python -m pytest
+
+  legacy:
+    name: Legacy page is built from the current source
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: Install the build tools
+        working-directory: tools
+        run: npm ci --ignore-scripts
+      - name: Check web/legacy matches web/pad
+        working-directory: tools
+        run: node build-legacy.mjs --check

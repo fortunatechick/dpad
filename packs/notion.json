@@ -1,0 +1,37 @@
+{
+  "name": "Notion",
+  "apps": ["notion"],
+  "about": "Pages, blocks and formatting in the Notion desktop app. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Notion",
+    "icon": "note",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Notion.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Search", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+p"}}},
+      {"kind": "button", "label": "New page", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+n"}}},
+      {"kind": "button", "label": "New tab", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "tab-new", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+t"}}},
+      {"kind": "button", "label": "New window", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "maximize", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+n"}}},
+      {"kind": "button", "label": "Back", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+lbracket"}}},
+      {"kind": "button", "label": "Forward", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+rbracket"}}},
+      {"kind": "button", "label": "Up one level", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+u"}}},
+      {"kind": "button", "label": "Copy link", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "link", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+l"}}},
+      {"kind": "button", "label": "Text", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+0"}}},
+      {"kind": "button", "label": "Heading 1", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+1"}}},
+      {"kind": "button", "label": "Heading 2", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+2"}}},
+      {"kind": "button", "label": "Heading 3", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+3"}}},
+      {"kind": "button", "label": "To-do", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "check", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+4"}}},
+      {"kind": "button", "label": "Bullets", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+5"}}},
+      {"kind": "button", "label": "Numbers", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+6"}}},
+      {"kind": "button", "label": "Toggle", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+7"}}},
+      {"kind": "button", "label": "Bold", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+b"}}},
+      {"kind": "button", "label": "Inline code", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "code", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "Comment", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "chat", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+m"}}},
+      {"kind": "button", "label": "Duplicate", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "Block menu", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "macro", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+slash"}}},
+      {"kind": "button", "label": "Open toggles", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+t"}}},
+      {"kind": "button", "label": "Dark mode", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "moon", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+l"}}},
+      {"kind": "button", "label": "Undo", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}}
+    ]
+  }
+}

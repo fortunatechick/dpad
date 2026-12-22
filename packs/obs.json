@@ -1,0 +1,33 @@
+{
+  "name": "OBS Studio",
+  "apps": ["obs"],
+  "about": "OBS has no hotkeys until you set them. In OBS open Settings, Hotkeys, click a box such as Start Recording, then tap the matching tile here. The tiles send F13 to F24, which no normal keyboard has.",
+  "focus": false,
+  "page": {
+    "name": "OBS",
+    "icon": "camera",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["obs64.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Scene 1", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "f13"}}},
+      {"kind": "button", "label": "Scene 2", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "f14"}}},
+      {"kind": "button", "label": "Scene 3", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "f15"}}},
+      {"kind": "button", "label": "Scene 4", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "f16"}}},
+      {"kind": "button", "label": "Start record", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "video", "action": {"id": "key.shortcut", "args": {"keys": "f17"}}},
+      {"kind": "button", "label": "Stop record", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "f18"}}},
+      {"kind": "button", "label": "Start stream", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "wifi", "action": {"id": "key.shortcut", "args": {"keys": "f19"}}},
+      {"kind": "button", "label": "Stop stream", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "f20"}}},
+      {"kind": "button", "label": "Mute mic", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "mic-off", "action": {"id": "key.shortcut", "args": {"keys": "f21"}}},
+      {"kind": "button", "label": "Mute desktop", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "volume-off", "action": {"id": "key.shortcut", "args": {"keys": "f22"}}},
+      {"kind": "button", "label": "Save replay", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "back-10", "action": {"id": "key.shortcut", "args": {"keys": "f23"}}},
+      {"kind": "button", "label": "Transition", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "f24"}}},
+      {"kind": "button", "label": "Pause record", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "pause", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f13"}}},
+      {"kind": "button", "label": "Virtual cam", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "camera", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f14"}}},
+      {"kind": "button", "label": "Source 1", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "image", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f15"}}},
+      {"kind": "button", "label": "Source 2", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "image", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f16"}}},
+      {"kind": "slider", "label": "Volume", "x": 0, "y": 5, "w": 3, "h": 1, "icon": "volume", "stateKey": "audio.volume"},
+      {"kind": "slider", "label": "Mic level", "x": 3, "y": 5, "w": 3, "h": 1, "icon": "mic", "stateKey": "mic.level"},
+      {"kind": "stats", "label": "PC load", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "gauge"}
+    ]
+  }
+}

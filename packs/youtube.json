@@ -1,0 +1,32 @@
+{
+  "name": "YouTube",
+  "apps": [],
+  "about": "Player keys for YouTube in any browser. Click the video once first. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "YouTube",
+    "icon": "video",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": [],
+    "tiles": [
+      {"kind": "button", "label": "Play", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "play-pause", "action": {"id": "key.shortcut", "args": {"keys": "k"}}},
+      {"kind": "button", "label": "Fullscreen", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "fullscreen", "action": {"id": "youtube.fullscreen"}},
+      {"kind": "button", "label": "Captions", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "captions", "action": {"id": "youtube.captions"}},
+      {"kind": "button", "label": "Mute video", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "volume-off", "action": {"id": "key.shortcut", "args": {"keys": "m"}}},
+      {"kind": "button", "label": "Back 10 s", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "back-10", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "j"}}},
+      {"kind": "button", "label": "Skip 10 s", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "forward-10", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "l"}}},
+      {"kind": "button", "label": "Last chapter", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "previous", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+left"}}},
+      {"kind": "button", "label": "Next chapter", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "next", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+right"}}},
+      {"kind": "button", "label": "Slower", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "slower", "action": {"id": "youtube.slower"}},
+      {"kind": "button", "label": "Faster", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "faster", "action": {"id": "youtube.faster"}},
+      {"kind": "button", "label": "Restart", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "repeat", "action": {"id": "key.shortcut", "args": {"keys": "0"}}},
+      {"kind": "button", "label": "Next video", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "next", "action": {"id": "key.shortcut", "args": {"keys": "shift+n"}}},
+      {"kind": "button", "label": "Miniplayer", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "i"}}},
+      {"kind": "button", "label": "Search", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "slash"}}},
+      {"kind": "button", "label": "Frame back", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "arrow-left", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "comma"}}},
+      {"kind": "button", "label": "Frame on", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "arrow-right", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "period"}}},
+      {"kind": "slider", "label": "Volume", "x": 0, "y": 5, "w": 3, "h": 1, "icon": "volume", "stateKey": "audio.volume"},
+      {"kind": "button", "label": "Open YouTube", "x": 3, "y": 5, "w": 3, "h": 1, "icon": "globe", "action": {"id": "app.open", "args": {"kind": "url", "target": "https://www.youtube.com/"}}},
+      {"kind": "button", "label": "Subscriptions", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "heart", "action": {"id": "app.open", "args": {"kind": "url", "target": "https://www.youtube.com/feed/subscriptions"}}}
+    ]
+  }
+}

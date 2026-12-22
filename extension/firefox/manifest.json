@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "name": "DPAD Tabs",
+  "version": "1.1.0",
+  "description": "Shows your open tabs on your DPAD and lets the pad switch, close, mute and pin them.",
+  "permissions": [
+    "tabs",
+    "alarms",
+    "storage"
+  ],
+  "incognito": "not_allowed",
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "browser_action": {
+    "default_title": "DPAD Tabs",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "popup.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tabs@dpad.local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["browsingActivity"]
+      }
+    }
+  }
+}

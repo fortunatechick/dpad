@@ -1,0 +1,37 @@
+{
+  "name": "Audacity",
+  "apps": ["audacity"],
+  "about": "Recording and editing in Audacity 3. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Audacity",
+    "icon": "mic",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Audacity.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Record", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "mic", "action": {"id": "key.shortcut", "args": {"keys": "r"}}},
+      {"kind": "button", "label": "Play", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "play-pause", "action": {"id": "key.shortcut", "args": {"keys": "space"}}},
+      {"kind": "button", "label": "Pause", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "pause", "action": {"id": "key.shortcut", "args": {"keys": "p"}}},
+      {"kind": "button", "label": "Go to start", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "previous", "action": {"id": "key.shortcut", "args": {"keys": "home"}}},
+      {"kind": "button", "label": "Cut", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+x"}}},
+      {"kind": "button", "label": "Copy", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+c"}}},
+      {"kind": "button", "label": "Paste", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "paste", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+v"}}},
+      {"kind": "button", "label": "Delete", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "delete"}}},
+      {"kind": "button", "label": "Split", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+i"}}},
+      {"kind": "button", "label": "Trim", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+t"}}},
+      {"kind": "button", "label": "Silence", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "volume-off", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+l"}}},
+      {"kind": "button", "label": "Duplicate", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "Zoom out", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "zoom-out", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+3"}}},
+      {"kind": "button", "label": "Zoom in", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "zoom-in", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+1"}}},
+      {"kind": "button", "label": "To selection", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "Fit project", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "zoom-reset", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Label here", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+b"}}},
+      {"kind": "button", "label": "Label playing", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+m"}}},
+      {"kind": "button", "label": "Repeat effect", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "repeat", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}},
+      {"kind": "button", "label": "Select all", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "select-all", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+a"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Redo", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "redo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+z"}}},
+      {"kind": "button", "label": "Save", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Export", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "music", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+e"}}}
+    ]
+  }
+}

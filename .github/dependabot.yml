@@ -1,0 +1,21 @@
+version: 2
+updates:
+  # After a Python update, check requirements.lock.txt still has wheels for 3.11 to 3.13 and update THIRD_PARTY.md.
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      python:
+        patterns: ["*"]
+  - package-ecosystem: npm
+    directory: /tools
+    schedule:
+      interval: monthly
+    groups:
+      build-tools:
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

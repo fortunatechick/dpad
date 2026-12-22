@@ -1,0 +1,24 @@
+# What DPAD imports when it runs. install.ps1 and CI use the pinned, hash-checked requirements.lock.txt;
+# this list is for trying newer versions. Test tools are in requirements-dev.txt.
+fastapi
+uvicorn
+websockets
+httpx
+pycaw
+pywin32
+comtypes
+winrt-runtime
+winrt-Windows.Media.Control
+winrt-Windows.Media
+winrt-Windows.Foundation
+winrt-Windows.Foundation.Collections
+winrt-Windows.Storage.Streams
+winrt-Windows.Devices.Bluetooth
+winrt-Windows.Devices.Enumeration
+winrt-Windows.Devices.Radios
+psutil
+zeroconf
+pystray
+qrcode
+Pillow
+screen-brightness-control

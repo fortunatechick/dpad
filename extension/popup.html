@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>DPAD Tabs</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { width: 260px; margin: 0; padding: 12px; font: 13px system-ui, sans-serif; }
+  #status { margin: 0 0 4px; font-weight: 600; }
+  #help { margin: 0 0 10px; opacity: .75; }
+  label { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; }
+  input, select { width: 110px; font: inherit; }
+</style>
+<p id="status">Checking…</p>
+<p id="help"></p>
+<label>DPAD port <input id="port" type="number" min="1024" max="65535" placeholder="7420"></label>
+<label id="which">This browser is
+  <select id="browser">
+    <option value="">Automatic</option>
+    <option value="chrome">Chrome</option>
+    <option value="brave">Brave</option>
+    <option value="edge">Edge</option>
+    <option value="opera">Opera</option>
+    <option value="vivaldi">Vivaldi</option>
+    <option value="chromium">Another one</option>
+  </select>
+</label>
+<script src="popup.js"></script>
+</html>

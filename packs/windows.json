@@ -1,0 +1,37 @@
+{
+  "name": "Windows basics",
+  "apps": [],
+  "about": "The Windows key shortcuts worth having on a pad. Widgets, snap layouts and notifications open on their own in Windows 11; Windows 10 shows them differently or not at all.",
+  "page": {
+    "name": "Windows+",
+    "icon": "desktop",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": [],
+    "tiles": [
+      {"kind": "button", "label": "Start", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "app", "action": {"id": "key.shortcut", "args": {"keys": "win"}}},
+      {"kind": "button", "label": "Search", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "win+s"}}},
+      {"kind": "button", "label": "Task View", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "task-view", "action": {"id": "window.taskView"}},
+      {"kind": "button", "label": "Explorer", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "folder", "action": {"id": "key.shortcut", "args": {"keys": "win+e"}}},
+      {"kind": "button", "label": "Settings", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "settings", "action": {"id": "key.shortcut", "args": {"keys": "win+i"}}},
+      {"kind": "button", "label": "Quick panel", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "sliders", "action": {"id": "key.shortcut", "args": {"keys": "win+a"}}},
+      {"kind": "button", "label": "Notifications", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "chat", "action": {"id": "key.shortcut", "args": {"keys": "win+n"}}},
+      {"kind": "button", "label": "Widgets", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "weather", "action": {"id": "key.shortcut", "args": {"keys": "win+w"}}},
+      {"kind": "button", "label": "Snap left", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "snap-left", "action": {"id": "window.snapLeft"}},
+      {"kind": "button", "label": "Snap right", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "window.snapRight"}},
+      {"kind": "button", "label": "Snap layouts", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "win+z"}}},
+      {"kind": "button", "label": "Desktop", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "desktop", "action": {"id": "window.showDesktop"}},
+      {"kind": "button", "label": "Clipboard", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "clipboard", "action": {"id": "clipboard.history"}},
+      {"kind": "button", "label": "Emoji", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "emoji", "action": {"id": "emoji.panel"}},
+      {"kind": "button", "label": "Dictate", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "mic", "action": {"id": "key.shortcut", "args": {"keys": "win+h"}}},
+      {"kind": "button", "label": "Snip", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "screenshot-area", "action": {"id": "screenshot.area"}},
+      {"kind": "button", "label": "Project", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "display-off", "action": {"id": "key.shortcut", "args": {"keys": "win+p"}}},
+      {"kind": "button", "label": "Cast", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "wifi", "action": {"id": "key.shortcut", "args": {"keys": "win+k"}}},
+      {"kind": "button", "label": "Run", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "terminal", "action": {"id": "key.shortcut", "args": {"keys": "win+r"}}},
+      {"kind": "button", "label": "Task Manager", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "gauge", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+esc"}}},
+      {"kind": "button", "label": "Zoom in", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "zoom-in", "action": {"id": "key.shortcut", "args": {"keys": "win+plus"}}},
+      {"kind": "button", "label": "Zoom out", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "zoom-out", "action": {"id": "key.shortcut", "args": {"keys": "win+minus"}}},
+      {"kind": "button", "label": "Quit zoom", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "win+esc"}}},
+      {"kind": "button", "label": "Lock", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "lock", "action": {"id": "system.lock"}}
+    ]
+  }
+}

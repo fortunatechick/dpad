@@ -1,0 +1,41 @@
+{
+  "name": "DaVinci Resolve",
+  "apps": ["davinci-resolve"],
+  "about": "Pages, cutting and playback in DaVinci Resolve, with its own keyboard preset. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Resolve",
+    "icon": "film",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Resolve.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Media", "x": 0, "y": 0, "w": 1, "h": 1, "icon": "folder", "action": {"id": "key.shortcut", "args": {"keys": "shift+2"}}},
+      {"kind": "button", "label": "Cut", "x": 1, "y": 0, "w": 1, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "shift+3"}}},
+      {"kind": "button", "label": "Edit", "x": 2, "y": 0, "w": 1, "h": 1, "icon": "film", "action": {"id": "key.shortcut", "args": {"keys": "shift+4"}}},
+      {"kind": "button", "label": "Fusion", "x": 3, "y": 0, "w": 1, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "shift+5"}}},
+      {"kind": "button", "label": "Colour", "x": 4, "y": 0, "w": 1, "h": 1, "icon": "palette", "action": {"id": "key.shortcut", "args": {"keys": "shift+6"}}},
+      {"kind": "button", "label": "Fairlight", "x": 5, "y": 0, "w": 1, "h": 1, "icon": "music", "action": {"id": "key.shortcut", "args": {"keys": "shift+7"}}},
+      {"kind": "button", "label": "Deliver", "x": 6, "y": 0, "w": 1, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "shift+8"}}},
+      {"kind": "button", "label": "Full view", "x": 7, "y": 0, "w": 1, "h": 1, "icon": "fullscreen", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Reverse", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "back-10", "action": {"id": "key.shortcut", "args": {"keys": "j"}}},
+      {"kind": "button", "label": "Stop", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "pause", "action": {"id": "key.shortcut", "args": {"keys": "k"}}},
+      {"kind": "button", "label": "Forward", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "forward-10", "action": {"id": "key.shortcut", "args": {"keys": "l"}}},
+      {"kind": "button", "label": "Play", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "play-pause", "action": {"id": "key.shortcut", "args": {"keys": "space"}}},
+      {"kind": "button", "label": "Select mode", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "a"}}},
+      {"kind": "button", "label": "Trim mode", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "maximize", "action": {"id": "key.shortcut", "args": {"keys": "t"}}},
+      {"kind": "button", "label": "Blade mode", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "b"}}},
+      {"kind": "button", "label": "Split here", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+b"}}},
+      {"kind": "button", "label": "Trim start", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "snap-left", "action": {"id": "key.shortcut", "args": {"keys": "shift+lbracket"}}},
+      {"kind": "button", "label": "Trim end", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "shift+rbracket"}}},
+      {"kind": "button", "label": "Ripple delete", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "shift+delete"}}},
+      {"kind": "button", "label": "Snapping", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "link", "action": {"id": "key.shortcut", "args": {"keys": "n"}}},
+      {"kind": "button", "label": "Mark in", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "i"}}},
+      {"kind": "button", "label": "Mark out", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "o"}}},
+      {"kind": "button", "label": "Marker", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "m"}}},
+      {"kind": "button", "label": "Fit timeline", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "zoom-reset", "action": {"id": "key.shortcut", "args": {"keys": "shift+z"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Redo", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "redo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+z"}}},
+      {"kind": "button", "label": "Save", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Add node", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "alt+s"}}}
+    ]
+  }
+}

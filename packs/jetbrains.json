@@ -1,0 +1,37 @@
+{
+  "name": "JetBrains IDEs",
+  "apps": ["intellij", "pycharm", "webstorm", "phpstorm", "rider", "clion", "goland", "datagrip", "android-studio"],
+  "about": "IntelliJ IDEA, PyCharm, WebStorm, Rider, Android Studio and others, with the default Windows keymap. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "JetBrains",
+    "icon": "code",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["idea64.exe", "pycharm64.exe", "webstorm64.exe", "phpstorm64.exe", "rider64.exe", "clion64.exe", "goland64.exe", "datagrip64.exe", "studio64.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Find action", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "macro", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+a"}}},
+      {"kind": "button", "label": "Go to file", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+n"}}},
+      {"kind": "button", "label": "Recent files", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "clock", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "Find in files", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+f"}}},
+      {"kind": "button", "label": "Run", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "play", "action": {"id": "key.shortcut", "args": {"keys": "shift+f10"}}},
+      {"kind": "button", "label": "Debug", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "gauge", "action": {"id": "key.shortcut", "args": {"keys": "shift+f9"}}},
+      {"kind": "button", "label": "Stop", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f2"}}},
+      {"kind": "button", "label": "Build", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "cpu", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f9"}}},
+      {"kind": "button", "label": "Step over", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "f8"}}},
+      {"kind": "button", "label": "Step into", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "f7"}}},
+      {"kind": "button", "label": "Step out", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "shift+f8"}}},
+      {"kind": "button", "label": "Resume", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "play", "action": {"id": "key.shortcut", "args": {"keys": "f9"}}},
+      {"kind": "button", "label": "Breakpoint", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f8"}}},
+      {"kind": "button", "label": "Definition", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "code", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+b"}}},
+      {"kind": "button", "label": "Usages", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "alt+f7"}}},
+      {"kind": "button", "label": "Rename", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "shift+f6"}}},
+      {"kind": "button", "label": "Comment", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+slash"}}},
+      {"kind": "button", "label": "Reformat", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "select-all", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+l"}}},
+      {"kind": "button", "label": "Quick fix", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "alt+enter"}}},
+      {"kind": "button", "label": "Generate", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "alt+insert"}}},
+      {"kind": "button", "label": "Commit", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "check", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}},
+      {"kind": "button", "label": "Push", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+k"}}},
+      {"kind": "button", "label": "Terminal", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "terminal", "action": {"id": "key.shortcut", "args": {"keys": "alt+f12"}}},
+      {"kind": "button", "label": "Project", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "folder", "action": {"id": "key.shortcut", "args": {"keys": "alt+1"}}}
+    ]
+  }
+}

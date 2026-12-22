@@ -1,0 +1,37 @@
+{
+  "name": "Visual Studio",
+  "apps": ["visual-studio"],
+  "about": "Visual Studio with the General keyboard profile. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Vis Studio",
+    "icon": "code",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["devenv.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Start", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "play", "action": {"id": "key.shortcut", "args": {"keys": "f5"}}},
+      {"kind": "button", "label": "Stop", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "shift+f5"}}},
+      {"kind": "button", "label": "Build", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "cpu", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+b"}}},
+      {"kind": "button", "label": "Restart", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "restart", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+f5"}}},
+      {"kind": "button", "label": "Step over", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "f10"}}},
+      {"kind": "button", "label": "Step into", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "f11"}}},
+      {"kind": "button", "label": "Step out", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "shift+f11"}}},
+      {"kind": "button", "label": "Breakpoint", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "f9"}}},
+      {"kind": "button", "label": "Go to all", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+t"}}},
+      {"kind": "button", "label": "Definition", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "code", "action": {"id": "key.shortcut", "args": {"keys": "f12"}}},
+      {"kind": "button", "label": "References", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "shift+f12"}}},
+      {"kind": "button", "label": "Rename", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "note", "action": {"id": "macro.run", "args": {"steps": [{"action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}, "delayMs": 0}, {"action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}, "delayMs": 100}]}}},
+      {"kind": "button", "label": "Comment", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "text", "action": {"id": "macro.run", "args": {"steps": [{"action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}, "delayMs": 0}, {"action": {"id": "key.shortcut", "args": {"keys": "ctrl+c"}}, "delayMs": 100}]}}},
+      {"kind": "button", "label": "Uncomment", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "text", "action": {"id": "macro.run", "args": {"steps": [{"action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}, "delayMs": 0}, {"action": {"id": "key.shortcut", "args": {"keys": "ctrl+u"}}, "delayMs": 100}]}}},
+      {"kind": "button", "label": "Format", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "select-all", "action": {"id": "macro.run", "args": {"steps": [{"action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}, "delayMs": 0}, {"action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}, "delayMs": 100}]}}},
+      {"kind": "button", "label": "Find in files", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+f"}}},
+      {"kind": "button", "label": "Go back", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+minus"}}},
+      {"kind": "button", "label": "Go forward", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+minus"}}},
+      {"kind": "button", "label": "Error list", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "check", "action": {"id": "macro.run", "args": {"steps": [{"action": {"id": "key.shortcut", "args": {"keys": "ctrl+backslash"}}, "delayMs": 0}, {"action": {"id": "key.shortcut", "args": {"keys": "e"}}, "delayMs": 100}]}}},
+      {"kind": "button", "label": "Save all", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+s"}}},
+      {"kind": "button", "label": "Run no debug", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "play", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f5"}}},
+      {"kind": "button", "label": "Run tests", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "check", "action": {"id": "macro.run", "args": {"steps": [{"action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}, "delayMs": 0}, {"action": {"id": "key.shortcut", "args": {"keys": "a"}}, "delayMs": 100}]}}},
+      {"kind": "button", "label": "Tests", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "gauge", "action": {"id": "macro.run", "args": {"steps": [{"action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}, "delayMs": 0}, {"action": {"id": "key.shortcut", "args": {"keys": "t"}}, "delayMs": 100}]}}},
+      {"kind": "button", "label": "Undo", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}}
+    ]
+  }
+}

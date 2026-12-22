@@ -1,0 +1,35 @@
+{
+  "name": "Gaming",
+  "apps": ["game-bar"],
+  "about": "Recording, sound and voice chat for any game. The Game Bar keys need the Xbox Game Bar, and Discord's its default keys.",
+  "focus": false,
+  "page": {
+    "name": "Gaming",
+    "icon": "gamepad",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": [],
+    "tiles": [
+      {"kind": "button", "label": "Game Bar", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "gamepad", "action": {"id": "key.shortcut", "args": {"keys": "win+g"}}},
+      {"kind": "button", "label": "Record", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "video", "action": {"id": "key.shortcut", "args": {"keys": "win+alt+r"}}},
+      {"kind": "button", "label": "Save last clip", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "back-10", "action": {"id": "key.shortcut", "args": {"keys": "win+alt+g"}}},
+      {"kind": "button", "label": "Screenshot", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "camera", "action": {"id": "key.shortcut", "args": {"keys": "win+alt+printscreen"}}},
+      {"kind": "button", "label": "Bar mic", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "mic", "action": {"id": "key.shortcut", "args": {"keys": "win+alt+m"}}},
+      {"kind": "button", "label": "HDR", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "sun", "action": {"id": "key.shortcut", "args": {"keys": "win+alt+b"}}},
+      {"kind": "button", "label": "Window or full", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "key.shortcut", "args": {"keys": "alt+enter"}}},
+      {"kind": "button", "label": "Pause game", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "pause", "action": {"id": "key.shortcut", "args": {"keys": "esc"}}},
+      {"kind": "button", "label": "Discord mute", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "mic-off", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+m"}}},
+      {"kind": "button", "label": "Discord deafen", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "headphones", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+d"}}},
+      {"kind": "button", "label": "Mic mute", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "mic-off", "action": {"id": "mic.toggle"}, "stateKey": "mic.muted"},
+      {"kind": "button", "label": "Sound off", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "volume-off", "action": {"id": "audio.mute.toggle"}, "stateKey": "audio.muted"},
+      {"kind": "slider", "label": "Volume", "x": 0, "y": 3, "w": 4, "h": 1, "icon": "volume", "stateKey": "audio.volume"},
+      {"kind": "slider", "label": "Mic level", "x": 4, "y": 3, "w": 4, "h": 1, "icon": "mic", "stateKey": "mic.level"},
+      {"kind": "button", "label": "Previous", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "previous", "action": {"id": "media.previous"}},
+      {"kind": "button", "label": "Play music", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "play-pause", "action": {"id": "media.playPause"}, "stateKey": "media.playing"},
+      {"kind": "button", "label": "Next", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "next", "action": {"id": "media.next"}},
+      {"kind": "button", "label": "Output", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "speaker", "action": {"id": "audio.output.next"}},
+      {"kind": "stats", "label": "PC load", "x": 0, "y": 5, "w": 3, "h": 1, "icon": "gauge"},
+      {"kind": "button", "label": "Keep awake", "x": 3, "y": 5, "w": 3, "h": 1, "icon": "coffee", "action": {"id": "system.keepAwake.toggle"}, "stateKey": "system.keepAwake"},
+      {"kind": "button", "label": "Desktop", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "desktop", "action": {"id": "window.showDesktop"}}
+    ]
+  }
+}

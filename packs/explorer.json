@@ -1,0 +1,37 @@
+{
+  "name": "File Explorer",
+  "apps": ["file-explorer"],
+  "about": "Folders and files. Tabs need Windows 11.",
+  "page": {
+    "name": "Explorer",
+    "icon": "folder",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["explorer.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Back", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "alt+left"}}},
+      {"kind": "button", "label": "Forward", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "alt+right"}}},
+      {"kind": "button", "label": "Up a folder", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "alt+up"}}},
+      {"kind": "button", "label": "Refresh", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "reload", "action": {"id": "key.shortcut", "args": {"keys": "f5"}}},
+      {"kind": "button", "label": "Copy", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+c"}}},
+      {"kind": "button", "label": "Paste", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "paste", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+v"}}},
+      {"kind": "button", "label": "Cut", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+x"}}},
+      {"kind": "button", "label": "Undo", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "New folder", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "folder", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+n"}}},
+      {"kind": "button", "label": "Rename", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "f2"}}},
+      {"kind": "button", "label": "Properties", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "settings", "action": {"id": "key.shortcut", "args": {"keys": "alt+enter"}}},
+      {"kind": "button", "label": "Recycle", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "delete"}}},
+      {"kind": "button", "label": "Select all", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "select-all", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+a"}}},
+      {"kind": "button", "label": "Search", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Address bar", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "alt+d"}}},
+      {"kind": "button", "label": "Preview pane", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "image", "action": {"id": "key.shortcut", "args": {"keys": "alt+p"}}},
+      {"kind": "button", "label": "New tab", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "tab-new", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+t"}}},
+      {"kind": "button", "label": "Close tab", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "tab-close", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+w"}}},
+      {"kind": "button", "label": "Next tab", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "tab", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+tab"}}},
+      {"kind": "button", "label": "New window", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+n"}}},
+      {"kind": "button", "label": "Large icons", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+2"}}},
+      {"kind": "button", "label": "Details", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+6"}}},
+      {"kind": "button", "label": "Menu", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "shift+f10"}}},
+      {"kind": "button", "label": "Full screen", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "key.shortcut", "args": {"keys": "f11"}}}
+    ]
+  }
+}

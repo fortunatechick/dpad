@@ -1,0 +1,33 @@
+{
+  "name": "Slack",
+  "apps": ["slack"],
+  "about": "Channels, huddles and formatting in the Slack desktop app. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Slack",
+    "icon": "chat",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["slack.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Jump to", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}},
+      {"kind": "button", "label": "New message", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+n"}}},
+      {"kind": "button", "label": "Huddle", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "headphones", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+h"}}},
+      {"kind": "button", "label": "Huddle mute", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "mic-off", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+space"}}},
+      {"kind": "button", "label": "Unread up", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+up"}}},
+      {"kind": "button", "label": "Unread down", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+down"}}},
+      {"kind": "button", "label": "All unread", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "mail", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+a"}}},
+      {"kind": "button", "label": "Mark read", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "check", "action": {"id": "key.shortcut", "args": {"keys": "esc"}}},
+      {"kind": "button", "label": "Back", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "alt+left"}}},
+      {"kind": "button", "label": "Forward", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "alt+right"}}},
+      {"kind": "button", "label": "Threads", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "chat", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+t"}}},
+      {"kind": "button", "label": "Activity", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+m"}}},
+      {"kind": "button", "label": "Find here", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Set status", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "emoji", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+y"}}},
+      {"kind": "button", "label": "Send a file", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+o"}}},
+      {"kind": "button", "label": "Preferences", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "settings", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+comma"}}},
+      {"kind": "button", "label": "Bold", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+b"}}},
+      {"kind": "button", "label": "Italic", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+i"}}},
+      {"kind": "button", "label": "Code", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "code", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+c"}}},
+      {"kind": "button", "label": "Quote", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+9"}}}
+    ]
+  }
+}

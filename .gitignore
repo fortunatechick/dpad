@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+
+# The user's own files: layouts, settings, paired iPads, logs
+data/
+config/*.json
+*.log
+
+.claude/
+*.lnk
+extension/firefox/build/
+/config/*
+!/config/README.md

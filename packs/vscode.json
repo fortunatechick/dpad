@@ -1,0 +1,37 @@
+{
+  "name": "VS Code",
+  "apps": ["vscode", "vscode-insiders", "vscodium", "cursor", "windsurf"],
+  "about": "Visual Studio Code, and editors built on it such as Cursor and VSCodium. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "VS Code",
+    "icon": "code",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Code.exe", "Code - Insiders.exe", "VSCodium.exe", "Cursor.exe", "Windsurf.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Palette", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "macro", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+p"}}},
+      {"kind": "button", "label": "Go to file", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+p"}}},
+      {"kind": "button", "label": "Find in files", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+f"}}},
+      {"kind": "button", "label": "Terminal", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "terminal", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+backtick"}}},
+      {"kind": "button", "label": "Run", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "play", "action": {"id": "key.shortcut", "args": {"keys": "f5"}}},
+      {"kind": "button", "label": "Stop", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "shift+f5"}}},
+      {"kind": "button", "label": "Step over", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "f10"}}},
+      {"kind": "button", "label": "Step into", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "f11"}}},
+      {"kind": "button", "label": "Breakpoint", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "f9"}}},
+      {"kind": "button", "label": "Definition", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "code", "action": {"id": "key.shortcut", "args": {"keys": "f12"}}},
+      {"kind": "button", "label": "References", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "shift+f12"}}},
+      {"kind": "button", "label": "Rename", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "f2"}}},
+      {"kind": "button", "label": "Comment", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+slash"}}},
+      {"kind": "button", "label": "Format", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "select-all", "action": {"id": "key.shortcut", "args": {"keys": "shift+alt+f"}}},
+      {"kind": "button", "label": "Quick fix", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+period"}}},
+      {"kind": "button", "label": "Next match", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "Files", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "folder", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+e"}}},
+      {"kind": "button", "label": "Git", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+g"}}},
+      {"kind": "button", "label": "Extensions", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+x"}}},
+      {"kind": "button", "label": "Problems", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "check", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+m"}}},
+      {"kind": "button", "label": "Sidebar", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "snap-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+b"}}},
+      {"kind": "button", "label": "Split editor", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+backslash"}}},
+      {"kind": "button", "label": "Zen mode", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "macro.run", "args": {"steps": [{"action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}, "delayMs": 0}, {"action": {"id": "key.shortcut", "args": {"keys": "z"}}, "delayMs": 100}]}}},
+      {"kind": "button", "label": "Save all", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "macro.run", "args": {"steps": [{"action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}, "delayMs": 0}, {"action": {"id": "key.shortcut", "args": {"keys": "s"}}, "delayMs": 100}]}}}
+    ]
+  }
+}

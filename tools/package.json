@@ -1,0 +1,26 @@
+{
+  "name": "dpad-tools",
+  "private": true,
+  "type": "module",
+  "description": "Developer-only: builds web/legacy from web/pad. People who use DPAD never need this.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build-legacy.mjs",
+    "check": "node build-legacy.mjs --check"
+  },
+  "devDependencies": {
+    "@babel/core": "8.1.9",
+    "@babel/preset-env": "8.1.5",
+    "@mdn/browser-compat-data": "8.1.14",
+    "acorn": "8.19.2",
+    "acorn-walk": "8.3.5",
+    "autoprefixer": "10.7.1",
+    "esbuild": "0.28.2",
+    "postcss": "8.5.35",
+    "postcss-selector-parser": "7.2.1",
+    "postcss-value-parser": "4.2.0",
+    "terser": "5.51.4"
+  }
+}

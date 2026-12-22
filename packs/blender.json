@@ -1,0 +1,41 @@
+{
+  "name": "Blender",
+  "apps": ["blender"],
+  "about": "3D view, modelling and rendering in Blender with its default keymap. The pointer has to be over the 3D view. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Blender",
+    "icon": "layers",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["blender.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Move", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "g"}}},
+      {"kind": "button", "label": "Rotate", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "reload", "action": {"id": "key.shortcut", "args": {"keys": "r"}}},
+      {"kind": "button", "label": "Scale", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "maximize", "action": {"id": "key.shortcut", "args": {"keys": "s"}}},
+      {"kind": "button", "label": "Edit mode", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "tab"}}},
+      {"kind": "button", "label": "Add", "x": 0, "y": 1, "w": 1, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "shift+a"}}},
+      {"kind": "button", "label": "Duplicate", "x": 1, "y": 1, "w": 1, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "shift+d"}}},
+      {"kind": "button", "label": "Delete", "x": 2, "y": 1, "w": 1, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "x"}}},
+      {"kind": "button", "label": "Hide", "x": 3, "y": 1, "w": 1, "h": 1, "icon": "display-off", "action": {"id": "key.shortcut", "args": {"keys": "h"}}},
+      {"kind": "button", "label": "Extrude", "x": 4, "y": 1, "w": 1, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "e"}}},
+      {"kind": "button", "label": "Bevel", "x": 5, "y": 1, "w": 1, "h": 1, "icon": "palette", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+b"}}},
+      {"kind": "button", "label": "Loop cut", "x": 6, "y": 1, "w": 1, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}},
+      {"kind": "button", "label": "Inset", "x": 7, "y": 1, "w": 1, "h": 1, "icon": "minimize", "action": {"id": "key.shortcut", "args": {"keys": "i"}}},
+      {"kind": "button", "label": "Points", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "1"}}},
+      {"kind": "button", "label": "Edges", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "minimize", "action": {"id": "key.shortcut", "args": {"keys": "2"}}},
+      {"kind": "button", "label": "Faces", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "desktop", "action": {"id": "key.shortcut", "args": {"keys": "3"}}},
+      {"kind": "button", "label": "Select all", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "select-all", "action": {"id": "key.shortcut", "args": {"keys": "a"}}},
+      {"kind": "button", "label": "Front", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "desktop", "action": {"id": "key.shortcut", "args": {"keys": "num1"}}},
+      {"kind": "button", "label": "Side", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "num3"}}},
+      {"kind": "button", "label": "Top", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "num7"}}},
+      {"kind": "button", "label": "Camera", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "camera", "action": {"id": "key.shortcut", "args": {"keys": "num0"}}},
+      {"kind": "button", "label": "Focus", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "numdecimal"}}},
+      {"kind": "button", "label": "X-ray", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "alt+z"}}},
+      {"kind": "button", "label": "Shading", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "sun", "action": {"id": "key.shortcut", "args": {"keys": "z"}}},
+      {"kind": "button", "label": "Mode menu", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+tab"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Save", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Play", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "play-pause", "action": {"id": "key.shortcut", "args": {"keys": "space"}}},
+      {"kind": "button", "label": "Render", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "image", "action": {"id": "key.shortcut", "args": {"keys": "f12"}}}
+    ]
+  }
+}

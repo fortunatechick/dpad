@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="graphite">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DPAD">
+<meta name="format-detection" content="telephone=no">
+<title>DPAD</title>
+<link rel="apple-touch-icon" href="/pad/apple-touch-icon.png">
+<link rel="icon" href="/pad/apple-touch-icon.png">
+<link rel="stylesheet" href="/legacy/boot.css">
+<!-- Picks the modern page or the one for older iPads. ?legacy=1 and ?legacy=0 force one. -->
+<script src="/legacy/loader.js" id="loader" data-js="/pad/app.js" data-css="/pad/pad.css /pad/themes.css" data-old-js="/legacy/app.js" data-old-css="/legacy/app.css"></script>
+</head>
+<body>
+<div id="main" hidden>
+  <header id="bar"><nav id="nav"></nav><div id="status" role="status"></div></header>
+  <div id="view"><div id="strip"></div></div>
+  <div id="offline" hidden><div><strong>Reconnecting</strong><span>Controls are paused until this PC answers.</span></div></div>
+</div>
+<section id="pair" hidden>
+  <div class="card">
+    <h1>Pair this iPad</h1>
+    <p>On the PC, open the DPAD tray menu and choose "Show QR and pairing code".</p>
+    <p id="pairTip" class="sub" hidden>For full screen: tap Share, then Add to Home Screen, and pair in the new icon. It does not share the pairing with Safari.</p>
+    <div id="code" aria-live="polite"></div>
+    <p id="pairErr" role="alert"></p>
+    <div id="keys"></div>
+  </div>
+</section>
+<div id="toast" role="alert" hidden></div>
+<div id="night" hidden></div>
+<div id="boot">
+  <h1>DPAD</h1>
+  <p id="bootText">Starting…</p>
+  <p id="bootHelp">This takes longer than it should. Check that the PC is on, that DPAD is running, and that both are on the same Wi-Fi. <a href="/">Try again</a></p>
+</div>
+</body>
+</html>

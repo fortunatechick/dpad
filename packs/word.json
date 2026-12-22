@@ -1,0 +1,37 @@
+{
+  "name": "Word",
+  "apps": ["word"],
+  "about": "Formatting, headings and review in Microsoft Word on the desktop. Ctrl letters follow English Office. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Word",
+    "icon": "file",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["WINWORD.EXE"],
+    "tiles": [
+      {"kind": "button", "label": "Bold", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+b"}}},
+      {"kind": "button", "label": "Italic", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+i"}}},
+      {"kind": "button", "label": "Underline", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+u"}}},
+      {"kind": "button", "label": "Clear format", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+space"}}},
+      {"kind": "button", "label": "Heading 1", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+1"}}},
+      {"kind": "button", "label": "Heading 2", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+2"}}},
+      {"kind": "button", "label": "Heading 3", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+3"}}},
+      {"kind": "button", "label": "Normal text", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+n"}}},
+      {"kind": "button", "label": "Align left", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "snap-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+l"}}},
+      {"kind": "button", "label": "Centre", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "minimize", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "Align right", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}},
+      {"kind": "button", "label": "Bullets", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+l"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Redo", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "redo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+y"}}},
+      {"kind": "button", "label": "Find", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Replace", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "repeat", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+h"}}},
+      {"kind": "button", "label": "Comment", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "chat", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+m"}}},
+      {"kind": "button", "label": "Track changes", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+e"}}},
+      {"kind": "button", "label": "Spelling", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "check", "action": {"id": "key.shortcut", "args": {"keys": "f7"}}},
+      {"kind": "button", "label": "Link", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "link", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}},
+      {"kind": "button", "label": "Page break", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+enter"}}},
+      {"kind": "button", "label": "Save", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Save as", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "f12"}}},
+      {"kind": "button", "label": "Print", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+p"}}}
+    ]
+  }
+}

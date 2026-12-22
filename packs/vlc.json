@@ -1,0 +1,37 @@
+{
+  "name": "VLC",
+  "apps": ["vlc"],
+  "about": "Playback, subtitles and picture in VLC media player, with its default hotkeys. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "VLC",
+    "icon": "play",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["vlc.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Previous", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "previous", "action": {"id": "key.shortcut", "args": {"keys": "p"}}},
+      {"kind": "button", "label": "Play", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "play-pause", "action": {"id": "key.shortcut", "args": {"keys": "space"}}},
+      {"kind": "button", "label": "Next", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "next", "action": {"id": "key.shortcut", "args": {"keys": "n"}}},
+      {"kind": "button", "label": "Fullscreen", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "key.shortcut", "args": {"keys": "f"}}},
+      {"kind": "button", "label": "Back 10 s", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "back-10", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "alt+left"}}},
+      {"kind": "button", "label": "Skip 10 s", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "forward-10", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "alt+right"}}},
+      {"kind": "button", "label": "Back 1 min", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "arrow-left", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+left"}}},
+      {"kind": "button", "label": "Skip 1 min", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "arrow-right", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+right"}}},
+      {"kind": "button", "label": "Slower", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "slower", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "lbracket"}}},
+      {"kind": "button", "label": "Normal speed", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "play", "action": {"id": "key.shortcut", "args": {"keys": "plus"}}},
+      {"kind": "button", "label": "Faster", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "faster", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "rbracket"}}},
+      {"kind": "button", "label": "Next frame", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "arrow-right", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "e"}}},
+      {"kind": "button", "label": "Subtitles", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "captions", "action": {"id": "key.shortcut", "args": {"keys": "v"}}},
+      {"kind": "button", "label": "Audio track", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "headphones", "action": {"id": "key.shortcut", "args": {"keys": "b"}}},
+      {"kind": "button", "label": "Subs earlier", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "arrow-left", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "g"}}},
+      {"kind": "button", "label": "Subs later", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "arrow-right", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "h"}}},
+      {"kind": "button", "label": "Aspect", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "maximize", "action": {"id": "key.shortcut", "args": {"keys": "a"}}},
+      {"kind": "button", "label": "Crop", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "c"}}},
+      {"kind": "button", "label": "Snapshot", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "camera", "action": {"id": "key.shortcut", "args": {"keys": "shift+s"}}},
+      {"kind": "button", "label": "Loop", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "repeat", "action": {"id": "key.shortcut", "args": {"keys": "l"}}},
+      {"kind": "slider", "label": "VLC volume", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "volume", "options": {"app": "vlc.exe"}},
+      {"kind": "button", "label": "Mute", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "volume-off", "action": {"id": "key.shortcut", "args": {"keys": "m"}}},
+      {"kind": "button", "label": "Playlist", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+l"}}},
+      {"kind": "button", "label": "Open file", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "folder-open", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+o"}}}
+    ]
+  }
+}

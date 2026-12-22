@@ -1,0 +1,37 @@
+{
+  "name": "Excel",
+  "apps": ["excel"],
+  "about": "Cells, sheets and formats in Microsoft Excel on the desktop. Ctrl letters follow English Office. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Excel",
+    "icon": "calculator",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["EXCEL.EXE"],
+    "tiles": [
+      {"kind": "button", "label": "Edit cell", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "f2"}}},
+      {"kind": "button", "label": "AutoSum", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "alt+plus"}}},
+      {"kind": "button", "label": "Fixed cell $", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "f4"}}},
+      {"kind": "button", "label": "Function", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "calculator", "action": {"id": "key.shortcut", "args": {"keys": "shift+f3"}}},
+      {"kind": "button", "label": "Filter", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "sliders", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+l"}}},
+      {"kind": "button", "label": "Table", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+t"}}},
+      {"kind": "button", "label": "Format cells", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "palette", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+1"}}},
+      {"kind": "button", "label": "Chart", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "gauge", "action": {"id": "key.shortcut", "args": {"keys": "alt+f1"}}},
+      {"kind": "button", "label": "Currency", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "cart", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+4"}}},
+      {"kind": "button", "label": "Percent", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "calculator", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+5"}}},
+      {"kind": "button", "label": "Today", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "calendar", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+semicolon"}}},
+      {"kind": "button", "label": "Time now", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "clock", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+semicolon"}}},
+      {"kind": "button", "label": "Insert", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+plus"}}},
+      {"kind": "button", "label": "Delete", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "minimize", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+minus"}}},
+      {"kind": "button", "label": "Fill down", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "Fill right", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}},
+      {"kind": "button", "label": "Last sheet", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+pageup"}}},
+      {"kind": "button", "label": "Next sheet", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+pagedown"}}},
+      {"kind": "button", "label": "New sheet", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "shift+f11"}}},
+      {"kind": "button", "label": "Select column", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "select-all", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+space"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Redo", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "redo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+y"}}},
+      {"kind": "button", "label": "Find", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Save", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}}
+    ]
+  }
+}

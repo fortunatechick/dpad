@@ -1,0 +1,41 @@
+{
+  "name": "Lightroom Classic",
+  "apps": ["lightroom-classic"],
+  "about": "Culling and developing in Adobe Lightroom Classic. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Lightroom",
+    "icon": "camera",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Lightroom.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Previous", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "arrow-left", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "left"}}},
+      {"kind": "button", "label": "Next", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "arrow-right", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "right"}}},
+      {"kind": "button", "label": "Pick", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "check", "action": {"id": "key.shortcut", "args": {"keys": "p"}}},
+      {"kind": "button", "label": "Reject", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "x"}}},
+      {"kind": "button", "label": "1 star", "x": 0, "y": 1, "w": 1, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "1"}}},
+      {"kind": "button", "label": "2 stars", "x": 1, "y": 1, "w": 1, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "2"}}},
+      {"kind": "button", "label": "3 stars", "x": 2, "y": 1, "w": 1, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "3"}}},
+      {"kind": "button", "label": "4 stars", "x": 3, "y": 1, "w": 1, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "4"}}},
+      {"kind": "button", "label": "5 stars", "x": 4, "y": 1, "w": 1, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "5"}}},
+      {"kind": "button", "label": "No stars", "x": 5, "y": 1, "w": 1, "h": 1, "icon": "minimize", "action": {"id": "key.shortcut", "args": {"keys": "0"}}},
+      {"kind": "button", "label": "Red", "x": 6, "y": 1, "w": 1, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "6"}}},
+      {"kind": "button", "label": "Yellow", "x": 7, "y": 1, "w": 1, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "7"}}},
+      {"kind": "button", "label": "Grid", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "g"}}},
+      {"kind": "button", "label": "Loupe", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "e"}}},
+      {"kind": "button", "label": "Compare", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "app-switcher", "action": {"id": "key.shortcut", "args": {"keys": "c"}}},
+      {"kind": "button", "label": "Survey", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "n"}}},
+      {"kind": "button", "label": "Develop", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "sliders", "action": {"id": "key.shortcut", "args": {"keys": "d"}}},
+      {"kind": "button", "label": "Crop", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "r"}}},
+      {"kind": "button", "label": "Masking", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "palette", "action": {"id": "key.shortcut", "args": {"keys": "shift+w"}}},
+      {"kind": "button", "label": "Before, after", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "repeat", "action": {"id": "key.shortcut", "args": {"keys": "y"}}},
+      {"kind": "button", "label": "Auto tone", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "sun", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+u"}}},
+      {"kind": "button", "label": "Copy look", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+c"}}},
+      {"kind": "button", "label": "Paste look", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "paste", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+v"}}},
+      {"kind": "button", "label": "Virtual copy", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+quote"}}},
+      {"kind": "button", "label": "Unflag", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "u"}}},
+      {"kind": "button", "label": "Lights out", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "moon", "action": {"id": "key.shortcut", "args": {"keys": "l"}}},
+      {"kind": "button", "label": "Undo", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Export", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+e"}}}
+    ]
+  }
+}

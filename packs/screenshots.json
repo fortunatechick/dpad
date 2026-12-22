@@ -1,0 +1,28 @@
+{
+  "name": "Screenshots",
+  "apps": ["snipping-tool"],
+  "about": "Pictures and recordings of the screen. Record an area needs Windows 11; game recording needs the Xbox Game Bar.",
+  "focus": false,
+  "page": {
+    "name": "Screenshots",
+    "icon": "screenshot",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": [],
+    "tiles": [
+      {"kind": "button", "label": "Snip an area", "x": 0, "y": 0, "w": 4, "h": 2, "icon": "screenshot-area", "action": {"id": "screenshot.area"}},
+      {"kind": "button", "label": "Full screen", "x": 4, "y": 0, "w": 4, "h": 2, "icon": "screenshot", "action": {"id": "screenshot.full"}},
+      {"kind": "button", "label": "Copy window", "x": 0, "y": 2, "w": 2, "h": 2, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "alt+printscreen"}}},
+      {"kind": "button", "label": "Copy screen", "x": 2, "y": 2, "w": 2, "h": 2, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "printscreen"}}},
+      {"kind": "button", "label": "Record area", "x": 4, "y": 2, "w": 2, "h": 2, "icon": "video", "action": {"id": "key.shortcut", "args": {"keys": "win+shift+r"}}},
+      {"kind": "button", "label": "Clipboard", "x": 6, "y": 2, "w": 2, "h": 2, "icon": "clipboard", "action": {"id": "clipboard.history"}},
+      {"kind": "button", "label": "Record app", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "video", "action": {"id": "key.shortcut", "args": {"keys": "win+alt+r"}}},
+      {"kind": "button", "label": "Save last clip", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "back-10", "action": {"id": "key.shortcut", "args": {"keys": "win+alt+g"}}},
+      {"kind": "button", "label": "Shot of game", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "camera", "action": {"id": "key.shortcut", "args": {"keys": "win+alt+printscreen"}}},
+      {"kind": "button", "label": "Game Bar", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "gamepad", "action": {"id": "key.shortcut", "args": {"keys": "win+g"}}},
+      {"kind": "button", "label": "Paste", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "paste", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+v"}}},
+      {"kind": "button", "label": "Undo", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Save", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Cancel", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "escape", "action": {"id": "key.shortcut", "args": {"keys": "esc"}}}
+    ]
+  }
+}

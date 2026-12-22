@@ -1,0 +1,10 @@
+name: Suggest something
+description: An idea that is not about one app.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do with your iPad, and why is it hard now?
+    validations:
+      required: true

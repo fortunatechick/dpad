@@ -1,0 +1,33 @@
+{
+  "name": "Clipchamp",
+  "apps": ["clipchamp"],
+  "about": "Cutting and timeline keys in Microsoft Clipchamp. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Clipchamp",
+    "icon": "film",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Clipchamp.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Start", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "previous", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+left"}}},
+      {"kind": "button", "label": "Play", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "play-pause", "action": {"id": "key.shortcut", "args": {"keys": "space"}}},
+      {"kind": "button", "label": "End", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "next", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+right"}}},
+      {"kind": "button", "label": "Split", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "s"}}},
+      {"kind": "button", "label": "Back", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "arrow-left", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "left"}}},
+      {"kind": "button", "label": "Forward", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "arrow-right", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "right"}}},
+      {"kind": "button", "label": "Jump back", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "back-10", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "shift+left"}}},
+      {"kind": "button", "label": "Jump on", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "forward-10", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "shift+right"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Redo", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "redo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+y"}}},
+      {"kind": "button", "label": "Delete", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "delete"}}},
+      {"kind": "button", "label": "Duplicate", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "Copy", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+c"}}},
+      {"kind": "button", "label": "Paste", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "paste", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+v"}}},
+      {"kind": "button", "label": "Group", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+g"}}},
+      {"kind": "button", "label": "Ungroup", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+g"}}},
+      {"kind": "button", "label": "Zoom out", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "zoom-out", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+minus"}}},
+      {"kind": "button", "label": "Zoom in", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "zoom-in", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+plus"}}},
+      {"kind": "button", "label": "Fit timeline", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "zoom-reset", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+0"}}},
+      {"kind": "button", "label": "Shortcuts", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "keyboard", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+slash"}}}
+    ]
+  }
+}

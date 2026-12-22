@@ -1,0 +1,33 @@
+{
+  "name": "Outlook",
+  "apps": ["outlook", "outlook-classic"],
+  "about": "Mail and calendar in new and classic Outlook. Search, Move, Print, Meeting and Appointment are for classic Outlook.",
+  "page": {
+    "name": "Outlook",
+    "icon": "mail",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["olk.exe", "OUTLOOK.EXE"],
+    "tiles": [
+      {"kind": "button", "label": "New", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+n"}}},
+      {"kind": "button", "label": "Reply", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}},
+      {"kind": "button", "label": "Reply all", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+r"}}},
+      {"kind": "button", "label": "Forward", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Send", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "enter", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+enter"}}},
+      {"kind": "button", "label": "Delete", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "delete"}}},
+      {"kind": "button", "label": "Flag", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "insert"}}},
+      {"kind": "button", "label": "Undo", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Mark read", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "check", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+q"}}},
+      {"kind": "button", "label": "Mark unread", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "mail", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+u"}}},
+      {"kind": "button", "label": "Up", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "arrow-up", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "up"}}},
+      {"kind": "button", "label": "Down", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "arrow-down", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "down"}}},
+      {"kind": "button", "label": "Mail", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "mail", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+1"}}},
+      {"kind": "button", "label": "Calendar", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "calendar", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+2"}}},
+      {"kind": "button", "label": "Appointment", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "calendar", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+a"}}},
+      {"kind": "button", "label": "Meeting", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "video", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+q"}}},
+      {"kind": "button", "label": "Search", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "Move", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "folder", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+v"}}},
+      {"kind": "button", "label": "Print", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+p"}}},
+      {"kind": "button", "label": "Close", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "escape", "action": {"id": "key.shortcut", "args": {"keys": "esc"}}}
+    ]
+  }
+}

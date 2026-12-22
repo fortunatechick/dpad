@@ -1,0 +1,27 @@
+{
+  "name": "Steam",
+  "apps": ["steam"],
+  "about": "Steam's windows, and its keys inside a game. Add marker needs game recording turned on in Steam's settings.",
+  "focus": false,
+  "page": {
+    "name": "Steam",
+    "icon": "gamepad",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["steamwebhelper.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Library", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "gamepad", "action": {"id": "app.open", "args": {"kind": "url", "target": "steam://open/games"}}},
+      {"kind": "button", "label": "Store", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "cart", "action": {"id": "app.open", "args": {"kind": "url", "target": "steam://store"}}},
+      {"kind": "button", "label": "Friends", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "chat", "action": {"id": "app.open", "args": {"kind": "url", "target": "steam://open/friends"}}},
+      {"kind": "button", "label": "Downloads", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "arrow-down", "action": {"id": "app.open", "args": {"kind": "url", "target": "steam://open/downloads"}}},
+      {"kind": "button", "label": "Steam window", "x": 0, "y": 2, "w": 2, "h": 2, "icon": "desktop", "action": {"id": "app.open", "args": {"kind": "url", "target": "steam://open/main"}}},
+      {"kind": "button", "label": "Big Picture", "x": 2, "y": 2, "w": 2, "h": 2, "icon": "fullscreen", "action": {"id": "app.open", "args": {"kind": "url", "target": "steam://open/bigpicture"}}},
+      {"kind": "button", "label": "Settings", "x": 4, "y": 2, "w": 2, "h": 2, "icon": "settings", "action": {"id": "app.open", "args": {"kind": "url", "target": "steam://open/settings"}}},
+      {"kind": "button", "label": "Mic mute", "x": 6, "y": 2, "w": 2, "h": 2, "icon": "mic-off", "action": {"id": "mic.toggle"}, "stateKey": "mic.muted"},
+      {"kind": "button", "label": "Overlay", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "shift+tab"}}},
+      {"kind": "button", "label": "Screenshot", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "camera", "action": {"id": "key.shortcut", "args": {"keys": "f12"}}},
+      {"kind": "button", "label": "Add marker", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f12"}}},
+      {"kind": "button", "label": "Mute", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "volume-off", "action": {"id": "audio.mute.toggle"}, "stateKey": "audio.muted"},
+      {"kind": "slider", "label": "Volume", "x": 0, "y": 5, "w": 8, "h": 1, "icon": "volume", "stateKey": "audio.volume"}
+    ]
+  }
+}

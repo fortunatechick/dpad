@@ -1,0 +1,41 @@
+{
+  "name": "Photoshop",
+  "apps": ["photoshop"],
+  "about": "Tools, layers and adjustments in Adobe Photoshop. Keys are the defaults on a US keyboard. Single keys work while you are not typing text.",
+  "page": {
+    "name": "Photoshop",
+    "icon": "image",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Photoshop.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Move", "x": 0, "y": 0, "w": 1, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "v"}}},
+      {"kind": "button", "label": "Brush", "x": 1, "y": 0, "w": 1, "h": 1, "icon": "palette", "action": {"id": "key.shortcut", "args": {"keys": "b"}}},
+      {"kind": "button", "label": "Eraser", "x": 2, "y": 0, "w": 1, "h": 1, "icon": "backspace", "action": {"id": "key.shortcut", "args": {"keys": "e"}}},
+      {"kind": "button", "label": "Clone", "x": 3, "y": 0, "w": 1, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "s"}}},
+      {"kind": "button", "label": "Lasso", "x": 4, "y": 0, "w": 1, "h": 1, "icon": "select-all", "action": {"id": "key.shortcut", "args": {"keys": "l"}}},
+      {"kind": "button", "label": "Crop", "x": 5, "y": 0, "w": 1, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "c"}}},
+      {"kind": "button", "label": "Text", "x": 6, "y": 0, "w": 1, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "t"}}},
+      {"kind": "button", "label": "Hand", "x": 7, "y": 0, "w": 1, "h": 1, "icon": "trackpad", "action": {"id": "key.shortcut", "args": {"keys": "h"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Redo", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "redo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+z"}}},
+      {"kind": "button", "label": "Transform", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "maximize", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+t"}}},
+      {"kind": "button", "label": "Deselect", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "New layer", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+n"}}},
+      {"kind": "button", "label": "Copy layer", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+j"}}},
+      {"kind": "button", "label": "Merge down", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "Group", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "folder", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+g"}}},
+      {"kind": "button", "label": "Levels", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "sliders", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+l"}}},
+      {"kind": "button", "label": "Curves", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "gauge", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+m"}}},
+      {"kind": "button", "label": "Hue", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "palette", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+u"}}},
+      {"kind": "button", "label": "Invert select", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "repeat", "action": {"id": "key.shortcut", "args": {"keys": "shift+f7"}}},
+      {"kind": "button", "label": "Smaller brush", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "zoom-out", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "lbracket"}}},
+      {"kind": "button", "label": "Larger brush", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "zoom-in", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "rbracket"}}},
+      {"kind": "button", "label": "Swap colours", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "shuffle", "action": {"id": "key.shortcut", "args": {"keys": "x"}}},
+      {"kind": "button", "label": "Reset colours", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "reload", "action": {"id": "key.shortcut", "args": {"keys": "d"}}},
+      {"kind": "button", "label": "Fit screen", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "zoom-reset", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+0"}}},
+      {"kind": "button", "label": "Full size", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+1"}}},
+      {"kind": "button", "label": "Save", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Save for web", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "image", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+shift+s"}}}
+    ]
+  }
+}

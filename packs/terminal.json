@@ -1,0 +1,37 @@
+{
+  "name": "Windows Terminal",
+  "apps": ["windows-terminal"],
+  "about": "Tabs and panes in Windows Terminal. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Terminal",
+    "icon": "terminal",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["WindowsTerminal.exe"],
+    "tiles": [
+      {"kind": "button", "label": "New tab", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "tab-new", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+t"}}},
+      {"kind": "button", "label": "Close pane", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "tab-close", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+w"}}},
+      {"kind": "button", "label": "Duplicate tab", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+d"}}},
+      {"kind": "button", "label": "New window", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+n"}}},
+      {"kind": "button", "label": "Previous tab", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+tab"}}},
+      {"kind": "button", "label": "Next tab", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+tab"}}},
+      {"kind": "button", "label": "Tab list", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+space"}}},
+      {"kind": "button", "label": "Find", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+f"}}},
+      {"kind": "button", "label": "Split right", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+plus"}}},
+      {"kind": "button", "label": "Split down", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "minimize", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+minus"}}},
+      {"kind": "button", "label": "Full screen", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "key.shortcut", "args": {"keys": "f11"}}},
+      {"kind": "button", "label": "Settings", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "settings", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+comma"}}},
+      {"kind": "button", "label": "Pane left", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "alt+left"}}},
+      {"kind": "button", "label": "Pane right", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "alt+right"}}},
+      {"kind": "button", "label": "Pane up", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "alt+up"}}},
+      {"kind": "button", "label": "Pane down", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "alt+down"}}},
+      {"kind": "button", "label": "Copy", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+c"}}},
+      {"kind": "button", "label": "Paste", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "paste", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+v"}}},
+      {"kind": "button", "label": "Select all", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "select-all", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+a"}}},
+      {"kind": "button", "label": "Last command", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "arrow-up", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "up"}}},
+      {"kind": "button", "label": "Smaller text", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "zoom-out", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+minus"}}},
+      {"kind": "button", "label": "Larger text", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "zoom-in", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+plus"}}},
+      {"kind": "button", "label": "To the top", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+home"}}},
+      {"kind": "button", "label": "To the end", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+end"}}}
+    ]
+  }
+}

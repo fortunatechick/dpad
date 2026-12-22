@@ -1,0 +1,33 @@
+{
+  "name": "Microsoft Teams",
+  "apps": ["teams", "teams-classic"],
+  "about": "Calls, meetings and chats in the Teams desktop app. Hold to talk needs Teams in front. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Teams",
+    "icon": "video",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["ms-teams.exe", "Teams.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Mute", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "mic-off", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+m"}}},
+      {"kind": "button", "label": "Camera", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "camera", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+o"}}},
+      {"kind": "button", "label": "Raise hand", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "emoji", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+k"}}},
+      {"kind": "button", "label": "Leave", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "phone", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+h"}}},
+      {"kind": "button", "label": "Hold to talk", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "mic", "action": {"id": "key.hold", "args": {"keys": "ctrl+space"}}},
+      {"kind": "button", "label": "Share", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "desktop", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+e"}}},
+      {"kind": "button", "label": "Speaker mute", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "volume-off", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+u"}}},
+      {"kind": "button", "label": "Full screen", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "key.shortcut", "args": {"keys": "f11"}}},
+      {"kind": "button", "label": "Take call", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "phone", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+s"}}},
+      {"kind": "button", "label": "With video", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "video", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+a"}}},
+      {"kind": "button", "label": "Decline", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+d"}}},
+      {"kind": "button", "label": "Admit people", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "check", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+y"}}},
+      {"kind": "button", "label": "Search", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "New chat", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "chat", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+n"}}},
+      {"kind": "button", "label": "Reply", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+r"}}},
+      {"kind": "button", "label": "Unread", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "mail", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+u"}}},
+      {"kind": "button", "label": "First app", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+1"}}},
+      {"kind": "button", "label": "Second app", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+2"}}},
+      {"kind": "button", "label": "Third app", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+3"}}},
+      {"kind": "button", "label": "Fourth app", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+4"}}}
+    ]
+  }
+}

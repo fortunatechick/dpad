@@ -1,0 +1,22 @@
+name: Support an app
+description: Ask for buttons for an app or music player, or offer them.
+labels: [app]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App name, and where it comes from (website or Microsoft Store)
+    validations:
+      required: true
+  - type: textarea
+    id: buttons
+    attributes:
+      label: Which buttons would you like, and what are their keyboard shortcuts?
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can write the pack (a JSON file) or test it.

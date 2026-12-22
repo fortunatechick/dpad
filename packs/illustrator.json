@@ -1,0 +1,41 @@
+{
+  "name": "Illustrator",
+  "apps": ["illustrator"],
+  "about": "Tools, arranging and paths in Adobe Illustrator. Keys are the defaults on a US keyboard. Single keys work while you are not typing text.",
+  "page": {
+    "name": "Illustrator",
+    "icon": "palette",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Illustrator.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Select", "x": 0, "y": 0, "w": 1, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "v"}}},
+      {"kind": "button", "label": "Direct", "x": 1, "y": 0, "w": 1, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "a"}}},
+      {"kind": "button", "label": "Pen", "x": 2, "y": 0, "w": 1, "h": 1, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "p"}}},
+      {"kind": "button", "label": "Text", "x": 3, "y": 0, "w": 1, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "t"}}},
+      {"kind": "button", "label": "Rectangle", "x": 4, "y": 0, "w": 1, "h": 1, "icon": "desktop", "action": {"id": "key.shortcut", "args": {"keys": "m"}}},
+      {"kind": "button", "label": "Ellipse", "x": 5, "y": 0, "w": 1, "h": 1, "icon": "clock", "action": {"id": "key.shortcut", "args": {"keys": "l"}}},
+      {"kind": "button", "label": "Rotate", "x": 6, "y": 0, "w": 1, "h": 1, "icon": "reload", "action": {"id": "key.shortcut", "args": {"keys": "r"}}},
+      {"kind": "button", "label": "Scale", "x": 7, "y": 0, "w": 1, "h": 1, "icon": "maximize", "action": {"id": "key.shortcut", "args": {"keys": "s"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Redo", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "redo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+z"}}},
+      {"kind": "button", "label": "Group", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+g"}}},
+      {"kind": "button", "label": "Ungroup", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+g"}}},
+      {"kind": "button", "label": "To front", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+rbracket"}}},
+      {"kind": "button", "label": "To back", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+lbracket"}}},
+      {"kind": "button", "label": "Join paths", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "link", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+j"}}},
+      {"kind": "button", "label": "Outline text", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+o"}}},
+      {"kind": "button", "label": "Clip mask", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+7"}}},
+      {"kind": "button", "label": "Release mask", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+7"}}},
+      {"kind": "button", "label": "Compound path", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+8"}}},
+      {"kind": "button", "label": "Lock", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "lock", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+2"}}},
+      {"kind": "button", "label": "Outline view", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+y"}}},
+      {"kind": "button", "label": "Fit all", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "zoom-reset", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+0"}}},
+      {"kind": "button", "label": "Zoom out", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "zoom-out", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+minus"}}},
+      {"kind": "button", "label": "Zoom in", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "zoom-in", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+plus"}}},
+      {"kind": "button", "label": "Artboards", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "shift+o"}}},
+      {"kind": "button", "label": "Paste in front", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "paste", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Save", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Export", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "image", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+e"}}}
+    ]
+  }
+}

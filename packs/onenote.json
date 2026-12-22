@@ -1,0 +1,33 @@
+{
+  "name": "OneNote",
+  "apps": ["onenote"],
+  "about": "Notes, tags and headings in OneNote on the desktop. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "OneNote",
+    "icon": "note",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["ONENOTE.EXE"],
+    "tiles": [
+      {"kind": "button", "label": "New page", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+n"}}},
+      {"kind": "button", "label": "New section", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "folder", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+t"}}},
+      {"kind": "button", "label": "Quick note", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+m"}}},
+      {"kind": "button", "label": "Search all", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "To-do", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "check", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+1"}}},
+      {"kind": "button", "label": "Important", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+2"}}},
+      {"kind": "button", "label": "Question", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "chat", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+3"}}},
+      {"kind": "button", "label": "Highlight", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "palette", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+h"}}},
+      {"kind": "button", "label": "Heading 1", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+1"}}},
+      {"kind": "button", "label": "Heading 2", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+2"}}},
+      {"kind": "button", "label": "Bullets", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+period"}}},
+      {"kind": "button", "label": "Numbers", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+slash"}}},
+      {"kind": "button", "label": "Indent less", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+left"}}},
+      {"kind": "button", "label": "Indent more", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+right"}}},
+      {"kind": "button", "label": "Add date", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "calendar", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+d"}}},
+      {"kind": "button", "label": "Find on page", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Sync", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "reload", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Full page", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "key.shortcut", "args": {"keys": "f11"}}},
+      {"kind": "button", "label": "Dock", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+d"}}}
+    ]
+  }
+}

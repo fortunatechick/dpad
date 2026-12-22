@@ -1,0 +1,36 @@
+{
+  "name": "Spotify",
+  "apps": ["spotify"],
+  "about": "Playback, volume and places in the Spotify desktop app.",
+  "page": {
+    "name": "Spotify",
+    "icon": "music",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Spotify.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Previous", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "previous", "action": {"id": "media.previous"}},
+      {"kind": "button", "label": "Play", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "play-pause", "action": {"id": "media.playPause"}, "stateKey": "media.playing"},
+      {"kind": "button", "label": "Next", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "next", "action": {"id": "media.next"}},
+      {"kind": "button", "label": "Like song", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "heart", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+b"}}},
+      {"kind": "button", "label": "Shuffle", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "shuffle", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Repeat", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "repeat", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}},
+      {"kind": "button", "label": "Search", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}},
+      {"kind": "button", "label": "Filter list", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Home", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "home", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+h"}}},
+      {"kind": "button", "label": "Liked songs", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+s"}}},
+      {"kind": "button", "label": "Queue", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+q"}}},
+      {"kind": "button", "label": "Now playing", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "music", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+j"}}},
+      {"kind": "button", "label": "Playlists", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "folder", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+1"}}},
+      {"kind": "button", "label": "Podcasts", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "mic", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+2"}}},
+      {"kind": "button", "label": "Artists", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "headphones", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+3"}}},
+      {"kind": "button", "label": "Albums", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+4"}}},
+      {"kind": "button", "label": "Made for you", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "gauge", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+m"}}},
+      {"kind": "button", "label": "New releases", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+n"}}},
+      {"kind": "button", "label": "Charts", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "sliders", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+c"}}},
+      {"kind": "button", "label": "Library", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "folder-open", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+0"}}},
+      {"kind": "slider", "label": "Spotify volume", "x": 0, "y": 5, "w": 3, "h": 1, "icon": "volume", "options": {"app": "Spotify.exe"}},
+      {"kind": "button", "label": "Library panel", "x": 3, "y": 5, "w": 3, "h": 1, "icon": "snap-left", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+l"}}},
+      {"kind": "button", "label": "Song panel", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+r"}}}
+    ]
+  }
+}

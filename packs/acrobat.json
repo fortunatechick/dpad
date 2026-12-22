@@ -1,0 +1,29 @@
+{
+  "name": "Adobe Acrobat",
+  "apps": ["acrobat"],
+  "about": "Reading PDFs in Acrobat and Acrobat Reader. H and V need single-key tools turned on in Acrobat's settings.",
+  "page": {
+    "name": "Acrobat",
+    "icon": "book",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Acrobat.exe", "AcroRd32.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Previous page", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+pageup"}}},
+      {"kind": "button", "label": "Next page", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+pagedown"}}},
+      {"kind": "button", "label": "First page", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "previous", "action": {"id": "key.shortcut", "args": {"keys": "home"}}},
+      {"kind": "button", "label": "Last page", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "next", "action": {"id": "key.shortcut", "args": {"keys": "end"}}},
+      {"kind": "button", "label": "Zoom out", "x": 0, "y": 2, "w": 2, "h": 2, "icon": "zoom-out", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+minus"}}},
+      {"kind": "button", "label": "Zoom in", "x": 2, "y": 2, "w": 2, "h": 2, "icon": "zoom-in", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+plus"}}},
+      {"kind": "button", "label": "Rotate view", "x": 4, "y": 2, "w": 2, "h": 2, "icon": "reload", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+plus"}}},
+      {"kind": "button", "label": "Full screen", "x": 6, "y": 2, "w": 2, "h": 2, "icon": "fullscreen", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+l"}}},
+      {"kind": "button", "label": "Find", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Find next", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "f3"}}},
+      {"kind": "button", "label": "Search all", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+f"}}},
+      {"kind": "button", "label": "Go to page", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+n"}}},
+      {"kind": "button", "label": "Hand", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "trackpad", "action": {"id": "key.shortcut", "args": {"keys": "h"}}},
+      {"kind": "button", "label": "Select", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "v"}}},
+      {"kind": "button", "label": "Side panel", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+f5"}}},
+      {"kind": "button", "label": "Print", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+p"}}}
+    ]
+  }
+}

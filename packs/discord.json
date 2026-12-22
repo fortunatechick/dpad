@@ -1,0 +1,32 @@
+{
+  "name": "Discord",
+  "apps": ["discord"],
+  "about": "Voice, chats and pickers in Discord. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Discord",
+    "icon": "chat",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Discord.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Mute", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "mic-off", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+m"}}},
+      {"kind": "button", "label": "Deafen", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "headphones", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+d"}}},
+      {"kind": "button", "label": "Soundboard", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "music", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+b"}}},
+      {"kind": "button", "label": "Back to call", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "phone", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+alt+v"}}},
+      {"kind": "button", "label": "Answer call", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "phone", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+enter"}}},
+      {"kind": "button", "label": "Call this chat", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "phone", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+quote"}}},
+      {"kind": "button", "label": "Switcher", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}},
+      {"kind": "button", "label": "All shortcuts", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "keyboard", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+slash"}}},
+      {"kind": "button", "label": "Channel up", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "alt+up"}}},
+      {"kind": "button", "label": "Channel down", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "alt+down"}}},
+      {"kind": "button", "label": "Unread up", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+up"}}},
+      {"kind": "button", "label": "Unread down", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+down"}}},
+      {"kind": "button", "label": "Emoji", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "emoji", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "GIFs", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "film", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+g"}}},
+      {"kind": "button", "label": "Stickers", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "image", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Send a file", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+u"}}},
+      {"kind": "slider", "label": "Discord volume", "x": 0, "y": 5, "w": 3, "h": 1, "icon": "volume", "options": {"app": "Discord.exe"}},
+      {"kind": "button", "label": "Pinned", "x": 3, "y": 5, "w": 3, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+p"}}},
+      {"kind": "button", "label": "Close", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "escape", "action": {"id": "key.shortcut", "args": {"keys": "esc"}}}
+    ]
+  }
+}

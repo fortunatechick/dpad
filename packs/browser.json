@@ -1,0 +1,37 @@
+{
+  "name": "Web browser",
+  "apps": ["chrome", "edge", "brave", "firefox", "opera", "opera-gx", "vivaldi", "arc"],
+  "about": "Tabs, zoom and history for Chrome, Edge, Firefox, Brave, Opera and Vivaldi.",
+  "page": {
+    "name": "Browser",
+    "icon": "globe",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["chrome.exe", "msedge.exe", "brave.exe", "firefox.exe", "opera.exe", "vivaldi.exe", "Arc.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Back", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "browser.back"}},
+      {"kind": "button", "label": "Forward", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "browser.forward"}},
+      {"kind": "button", "label": "Reload", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "reload", "action": {"id": "browser.reload"}},
+      {"kind": "button", "label": "Find", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "search", "action": {"id": "browser.find"}},
+      {"kind": "button", "label": "New tab", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "tab-new", "action": {"id": "browser.newTab"}},
+      {"kind": "button", "label": "Close tab", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "tab-close", "action": {"id": "browser.closeTab"}},
+      {"kind": "button", "label": "Reopen tab", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "tab-reopen", "action": {"id": "browser.reopenTab"}},
+      {"kind": "button", "label": "New window", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+n"}}},
+      {"kind": "button", "label": "Previous tab", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "browser.previousTab"}},
+      {"kind": "button", "label": "Next tab", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "browser.nextTab"}},
+      {"kind": "button", "label": "First tab", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "tab", "action": {"id": "browser.jumpTab", "args": {"index": 1}}},
+      {"kind": "button", "label": "Last tab", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "tab", "action": {"id": "browser.jumpTab", "args": {"index": 9}}},
+      {"kind": "button", "label": "Zoom out", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "zoom-out", "action": {"id": "browser.zoomOut"}},
+      {"kind": "button", "label": "Zoom in", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "zoom-in", "action": {"id": "browser.zoomIn"}},
+      {"kind": "button", "label": "Reset zoom", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "zoom-reset", "action": {"id": "browser.zoomReset"}},
+      {"kind": "button", "label": "Full screen", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "window.fullscreen"}},
+      {"kind": "button", "label": "Address bar", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "globe", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+l"}}},
+      {"kind": "button", "label": "Bookmark", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "History", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "clock", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+h"}}},
+      {"kind": "button", "label": "Downloads", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "folder-open", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+j"}}},
+      {"kind": "button", "label": "Home page", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "home", "action": {"id": "key.shortcut", "args": {"keys": "alt+home"}}},
+      {"kind": "button", "label": "Print", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+p"}}},
+      {"kind": "button", "label": "Page up", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "arrow-up", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "pageup"}}},
+      {"kind": "button", "label": "Page down", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "arrow-down", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "pagedown"}}}
+    ]
+  }
+}

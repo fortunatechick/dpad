@@ -1,0 +1,34 @@
+{
+  "name": "Zoom",
+  "apps": ["zoom"],
+  "about": "Meeting controls in the Zoom desktop app. The meeting window has to be in front.",
+  "focus": false,
+  "page": {
+    "name": "Zoom",
+    "icon": "video",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Zoom.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Mute", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "mic-off", "action": {"id": "key.shortcut", "args": {"keys": "alt+a"}}},
+      {"kind": "button", "label": "Camera", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "camera", "action": {"id": "key.shortcut", "args": {"keys": "alt+v"}}},
+      {"kind": "button", "label": "Raise hand", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "emoji", "action": {"id": "key.shortcut", "args": {"keys": "alt+y"}}},
+      {"kind": "button", "label": "Leave", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "phone", "action": {"id": "key.shortcut", "args": {"keys": "alt+q"}}},
+      {"kind": "button", "label": "Share", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "desktop", "action": {"id": "key.shortcut", "args": {"keys": "alt+s"}}},
+      {"kind": "button", "label": "Pause share", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "pause", "action": {"id": "key.shortcut", "args": {"keys": "alt+t"}}},
+      {"kind": "button", "label": "Chat", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "chat", "action": {"id": "key.shortcut", "args": {"keys": "alt+h"}}},
+      {"kind": "button", "label": "People", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "alt+u"}}},
+      {"kind": "button", "label": "Speaker view", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "maximize", "action": {"id": "key.shortcut", "args": {"keys": "alt+f1"}}},
+      {"kind": "button", "label": "Gallery view", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "numpad", "action": {"id": "key.shortcut", "args": {"keys": "alt+f2"}}},
+      {"kind": "button", "label": "Full screen", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "key.shortcut", "args": {"keys": "alt+f"}}},
+      {"kind": "button", "label": "Next camera", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "camera", "action": {"id": "key.shortcut", "args": {"keys": "alt+n"}}},
+      {"kind": "button", "label": "Record here", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "video", "action": {"id": "key.shortcut", "args": {"keys": "alt+r"}}},
+      {"kind": "button", "label": "Record cloud", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "weather", "action": {"id": "key.shortcut", "args": {"keys": "alt+c"}}},
+      {"kind": "button", "label": "Pause record", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "pause", "action": {"id": "key.shortcut", "args": {"keys": "alt+p"}}},
+      {"kind": "button", "label": "Mute everyone", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "volume-off", "action": {"id": "key.shortcut", "args": {"keys": "alt+m"}}},
+      {"kind": "button", "label": "Invite", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "alt+i"}}},
+      {"kind": "button", "label": "Copy invite", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "link", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+i"}}},
+      {"kind": "button", "label": "Clap", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "emoji", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+4"}}},
+      {"kind": "button", "label": "Thumbs up", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "check", "action": {"id": "key.shortcut", "args": {"keys": "alt+shift+5"}}}
+    ]
+  }
+}

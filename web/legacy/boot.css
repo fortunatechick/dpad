@@ -1,0 +1,13 @@
+/* What shows before, or instead of, the pad. Works without any script; plain enough for any browser. */
+#boot{position:absolute;top:0;right:0;bottom:0;left:0;padding:18% 24px 0;text-align:center;background:#0e1013;color:#f2f4f7;font:17px/1.5 -apple-system,"Helvetica Neue","Segoe UI",sans-serif}
+#boot h1{font-size:34px;margin:0 0 12px}
+#boot p{max-width:520px;margin:0 auto 12px}
+#boot a{color:#6cc4ff;white-space:nowrap}
+#main:not([hidden])~#boot,#pair:not([hidden])~#boot{display:none}
+/* Help appears by itself, even when no script ever runs. */
+#bootHelp{opacity:0;-webkit-animation:help 1s 7s forwards;animation:help 1s 7s forwards}
+@-webkit-keyframes help{to{opacity:1}}
+@keyframes help{to{opacity:1}}
+.failed-boot #bootHelp{display:none}
+/* loader.js reads this z-index to see whether the browser knows CSS variables (Safari 9.3 and later). */
+.probe{position:absolute;--probe:7;z-index:var(--probe)}

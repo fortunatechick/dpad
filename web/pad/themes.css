@@ -1,0 +1,59 @@
+/* Mood themes. Each sets the variables of pad.css, then adds character. Static effects only: the iPad stays quick.
+   These rules come after pad.css, so what must win over a theme (on, armed, done) names one class more there. */
+[data-theme=vintage]{--bg:#2b1b10;--tile:#f1e3c3;--tile2:#e0cb9f;--line:#9a7a45;--text:#2a1a0c;--dim:#5a4024;--accent:#9a3b1c;--on-accent:#fff6e0;--warn:#8a4b00;--bad:#a01c1c;--bar:#ecd6a8;--r:8px;--rk:8px;--font:"American Typewriter",Georgia,"Times New Roman",serif;--bgimg:repeating-linear-gradient(91deg,#0003 0 2px,#0000 2px 9px,#fff1 9px 10px,#0000 10px 23px),linear-gradient(#4a2f1b,#24150b);color-scheme:light}
+[data-theme=vintage] .tile{box-shadow:inset 0 0 0 3px var(--tile),inset 0 0 0 4px var(--line),0 3px 6px #0008}
+[data-theme=vintage] .k{background-image:linear-gradient(#fff6,#0000 60%,#0001)}
+[data-theme=vintage] .art img{filter:sepia(.55) contrast(.95)}
+
+[data-theme=crt]{--bg:#010602;--tile:#03130a;--tile2:#0a2b15;--line:#1f7a3d;--text:#8dffa8;--dim:#55d67a;--accent:#7dff9b;--on-accent:#021006;--warn:#ffd75e;--bad:#ff8a70;--r:3px;--rk:3px;--font:Menlo,"Courier New",monospace;--bgimg:radial-gradient(ellipse at center,#06301a,#010602 75%);--over:repeating-linear-gradient(#0000 0 2px,#0003 2px 4px),radial-gradient(ellipse at center,#0000 80%,#0006);color-scheme:dark}
+[data-theme=crt] .tile,[data-theme=crt] #bar{text-shadow:0 0 6px #3dff7a88}
+[data-theme=crt] .btn.on{text-shadow:none}
+[data-theme=crt] #nav button.cur::before{content:"> "}
+[data-theme=crt] .logo,[data-theme=crt] .art img,[data-theme=crt] .fav img{filter:grayscale(1) sepia(1) hue-rotate(75deg) saturate(4)}
+
+[data-theme=cyberpunk]{--bg:#07060f;--tile:#141021;--tile2:#2a1d45;--line:#d0246f;--text:#f7f4ff;--dim:#8fe9f5;--accent:#fcee0a;--on-accent:#0a0a12;--warn:#ff9f1c;--bad:#ff6b81;--r:0px;--rk:0px;--font:"Avenir Next Condensed","DIN Condensed","Arial Narrow",sans-serif;--bgimg:linear-gradient(135deg,#ff2a6d22,#0000 35%,#05d9e822),repeating-linear-gradient(135deg,#05d9e80d 0 1px,#0000 1px 14px);color-scheme:dark}
+[data-theme=cyberpunk] .tile{clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,16px 100%,0 calc(100% - 16px));border-left:5px solid #05d9e8;background-image:linear-gradient(135deg,#05d9e81a,#0000 40%),linear-gradient(225deg,var(--line) 11.5px,#0000 12px),linear-gradient(45deg,#05d9e8 11.5px,#0000 12px)}
+[data-theme=cyberpunk] .name,[data-theme=cyberpunk] .head,[data-theme=cyberpunk] #nav button,[data-theme=cyberpunk] .title{text-transform:uppercase;letter-spacing:.05em}
+[data-theme=cyberpunk] .big,[data-theme=cyberpunk] .title{text-shadow:2px 0 #ff2a6d,-2px 0 #05d9e8}
+[data-theme=cyberpunk] .btn.on{background-image:none}
+
+[data-theme=vaporwave]{--bg:#1c0b3b;--tile:#2b1555;--tile2:#47267f;--line:#d65fb4;--text:#fff4ff;--dim:#b8eaff;--accent:#37e6ee;--on-accent:#12062b;--warn:#ffd166;--bad:#ff9a9a;--r:18px;--font:"Avenir Next",Futura,"Century Gothic",sans-serif;--bgimg:repeating-linear-gradient(#0000 0 26px,#ff71ce30 26px 28px),repeating-linear-gradient(90deg,#0000 0 52px,#01cdfe26 52px 54px),linear-gradient(#1c0b3b,#6a1f7d 55%,#c8456f 85%,#e0834f);color-scheme:dark}
+[data-theme=vaporwave] .tile{background-image:linear-gradient(160deg,#ff71ce2b,#0000 55%)}
+[data-theme=vaporwave] .big{color:#ffd6f3;text-shadow:3px 3px 0 #b0317f}
+[data-theme=vaporwave] .track i{background-image:linear-gradient(90deg,#ff71ce,#01cdfe)}
+[data-theme=vaporwave] .track.vert i{background-image:linear-gradient(#01cdfe,#ff71ce)}
+[data-theme=vaporwave] .btn.on{background-image:none}
+
+[data-theme=handheld]{--bg:#8bac0f;--tile:#a5c426;--tile2:#96b41e;--line:#306230;--text:#0f380f;--dim:#1a431a;--accent:#0f380f;--on-accent:#b4d236;--warn:#0f380f;--bad:#4a1414;--bar:#0f380f;--r:0px;--rk:0px;--font:"Courier New",Menlo,monospace;--bgimg:repeating-linear-gradient(#0f380f14 0 1px,#0000 1px 4px),repeating-linear-gradient(90deg,#0f380f14 0 1px,#0000 1px 4px);color-scheme:light}
+[data-theme=handheld] .tile{border-width:3px;box-shadow:4px 4px 0 #0f380f66;font-weight:700}
+[data-theme=handheld] .logo,[data-theme=handheld] .art img,[data-theme=handheld] .fav img{filter:grayscale(1) sepia(1) hue-rotate(35deg) saturate(3) contrast(1.2);image-rendering:pixelated}
+[data-theme=handheld] svg.i{stroke-linecap:square;stroke-linejoin:miter;stroke-width:2.4}
+
+[data-theme=blueprint]{--bg:#0a376f;--tile:#0c4080;--tile2:#175399;--line:#86b6ee;--text:#f3f8ff;--dim:#c9dff8;--accent:#ffffff;--on-accent:#0a376f;--warn:#ffe08a;--bad:#ffc2b8;--r:0px;--rk:0px;--font:"Courier New",Menlo,monospace;--bgimg:repeating-linear-gradient(#ffffff2e 0 1px,#0000 1px 100px),repeating-linear-gradient(90deg,#ffffff2e 0 1px,#0000 1px 100px),repeating-linear-gradient(#ffffff14 0 1px,#0000 1px 20px),repeating-linear-gradient(90deg,#ffffff14 0 1px,#0000 1px 20px);color-scheme:dark}
+[data-theme=blueprint] .tile{border:1px solid var(--line);outline:1px dashed #86b6ee80;outline-offset:-6px}
+[data-theme=blueprint] svg.i{stroke-width:1.2}
+[data-theme=blueprint] .logo,[data-theme=blueprint] .art img{filter:grayscale(.8) contrast(1.1)}
+
+[data-theme=comic]{--bg:#ffd21f;--tile:#ffffff;--tile2:#d9f1ff;--line:#111111;--text:#111111;--dim:#3b3b3b;--accent:#d3002b;--on-accent:#ffffff;--warn:#8a3d00;--bad:#b00020;--bar:#111111;--r:10px;--font:"Chalkboard SE","Marker Felt","Comic Sans MS",sans-serif;--bgimg:radial-gradient(#ff7a00 22%,#0000 24%);--bgsize:14px 14px;color-scheme:light}
+[data-theme=comic] .tile{border-width:3px;box-shadow:4px 4px 0 #111}
+[data-theme=comic] .name,[data-theme=comic] .title,[data-theme=comic] .big{font-weight:700}
+[data-theme=comic] .big{color:#d3002b;text-shadow:2px 2px 0 #ffd21f}
+[data-theme=comic] svg.i{stroke-width:2.4}
+
+[data-theme=aurora]{--bg:#05111b;--tile:#0e222d;--tile2:#1a3947;--line:#2c6a70;--text:#effcf8;--dim:#a9d6d0;--accent:#7af0c4;--on-accent:#04211a;--warn:#ffd08a;--bad:#ff9d9d;--r:24px;--font:ui-rounded,-apple-system,"Segoe UI",sans-serif;--bgimg:radial-gradient(ellipse at 20% 0,#1f9d7a80,#0000 55%),radial-gradient(ellipse at 75% 10%,#6a4bd080,#0000 55%),radial-gradient(ellipse at 60% 100%,#0f5c7a80,#0000 60%);color-scheme:dark}
+[data-theme=aurora] .tile{border-width:1px;background-image:linear-gradient(170deg,#ffffff12,#0000 40%)}
+[data-theme=aurora] .btn.on{background-image:none}
+[data-theme=crt] #nav button,[data-theme=handheld] #nav button,[data-theme=blueprint] #nav button{font-size:14px;padding-left:2px;padding-right:2px;letter-spacing:-.03em}
+
+/* Quiet themes: few edges, muted colours. The dark ones keep large areas dim, for a dark room. */
+[data-theme=midnight]{--bg:#000000;--tile:#000000;--tile2:#121212;--line:#242424;--text:#c4c4c4;--dim:#8c8c8c;--accent:#8a8a8a;--on-accent:#000000;--warn:#c99a4a;--bad:#cf6f6f;--r:12px;color-scheme:dark}
+[data-theme=fog]{--bg:#17191c;--tile:#202327;--tile2:#2a2e33;--line:#2a2e33;--text:#d3d7dc;--dim:#a0a7b0;--accent:#93a5b8;--on-accent:#101418;--warn:#d8b070;--bad:#dc8e8e;--r:16px;color-scheme:dark}
+[data-theme=pine]{--bg:#0b110e;--tile:#121b17;--tile2:#1b2822;--line:#1e2d26;--text:#c6d3cb;--dim:#8ea398;--accent:#7da78f;--on-accent:#08120d;--warn:#cda866;--bad:#d08a80;--r:16px;color-scheme:dark}
+[data-theme=candle]{--bg:#0d0805;--tile:#150d08;--tile2:#22160d;--line:#2e1e12;--text:#dcb78c;--dim:#a88560;--accent:#c08a4a;--on-accent:#140a03;--warn:#e0a050;--bad:#d88068;--r:14px;color-scheme:dark}
+[data-theme=darkroom]{--bg:#000000;--tile:#080000;--tile2:#1a0303;--line:#3a0a08;--text:#e8503e;--dim:#d64c3b;--accent:#d84a38;--on-accent:#000000;--warn:#f06a40;--bad:#ff6a58;--r:8px;--rk:8px;color-scheme:dark}
+[data-theme=linen]{--bg:#f3f0ea;--tile:#faf8f4;--tile2:#ebe7df;--line:#ddd7cc;--text:#33312d;--dim:#64605a;--accent:#5c6b5e;--on-accent:#ffffff;--warn:#8a5a10;--bad:#a03c34;--r:16px;color-scheme:light}
+[data-theme=midnight] .tile,[data-theme=midnight] .k,[data-theme=fog] .tile,[data-theme=fog] .k,[data-theme=pine] .tile,[data-theme=pine] .k,[data-theme=candle] .tile,[data-theme=candle] .k,[data-theme=darkroom] .tile,[data-theme=darkroom] .k,[data-theme=linen] .tile,[data-theme=linen] .k{border-width:1px}
+[data-theme=midnight] svg.i,[data-theme=fog] svg.i,[data-theme=pine] svg.i,[data-theme=candle] svg.i,[data-theme=darkroom] svg.i,[data-theme=linen] svg.i{stroke-width:1.5}
+[data-theme=midnight] .big,[data-theme=fog] .big,[data-theme=pine] .big,[data-theme=candle] .big,[data-theme=darkroom] .big,[data-theme=linen] .big{font-weight:300}
+[data-theme=midnight] .logo,[data-theme=midnight] .art img,[data-theme=midnight] .fav img,[data-theme=candle] .logo,[data-theme=candle] .art img,[data-theme=candle] .fav img{filter:brightness(.7) saturate(.8)}
+[data-theme=darkroom] .logo,[data-theme=darkroom] .art img,[data-theme=darkroom] .fav img{filter:grayscale(1) brightness(.6) sepia(1) hue-rotate(-50deg) saturate(6)}

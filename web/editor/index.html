@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DPAD editor</title>
+<link rel="icon" href="/pad/apple-touch-icon.png">
+<link rel="stylesheet" href="/editor/editor.css">
+<script type="module" src="/editor/editor.js"></script>
+</head>
+<body>
+<header id="top">
+  <strong>DPAD</strong>
+  <nav id="views" aria-label="Sections"></nav>
+  <span class="grow"></span>
+  <span id="status" role="status">Loading</span>
+  <button id="undo" type="button" title="Undo (Ctrl+Z)">Undo</button>
+  <button id="redo" type="button" title="Redo (Ctrl+Y)">Redo</button>
+</header>
+<main id="main">
+  <section id="stage" aria-label="The pad as the iPad shows it">
+    <div id="pages" role="toolbar" aria-label="Pages"></div>
+    <div id="notice" role="status" hidden></div>
+    <div id="fit">
+      <div id="screen">
+        <iframe id="live" title="The pad" tabindex="-1" hidden></iframe>
+        <div id="over"></div>
+      </div>
+    </div>
+    <ul id="errors" role="alert"></ul>
+    <div id="tools"></div>
+    <div id="stop" role="alert" hidden></div>
+  </section>
+  <aside id="panel" aria-label="Options"></aside>
+</main>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

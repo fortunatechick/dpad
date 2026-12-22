@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "DPAD Tabs",
+  "version": "1.1.0",
+  "description": "Shows your open tabs on your DPAD and lets the pad switch, close, mute and pin them.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA9QqGVYeng0hNvF9bvULxyLNNKlqEYBYxurqAAc92C0FXr/IcpCGoGSGD6C6nJEt8bprryB8wm/tjEN7Ndg4oTmK4/41r7AppbCLtvoKONvaBOHEVJvRAft7ECW3BSKfY99fXCKplZnZsp7kV/NES89pCWW7sF+mk2HuE7fR+XiIAf8bTFU5O79RNAzMHfUXtdy8wTp1h4uxEUZxTuSWz3vzKvPDAYrwSVC1sP2lX//tiY5zIOa4jxLztUvJMC4YKek0YbHpgwj0ouyZL5aX9447SOo9m1JTCIJwShgB+RaYN5DH749rqv34/HeZyUzkqwA4BmIZ/UemzTmjzKlTNUwIDAQAB",
+  "permissions": [
+    "tabs",
+    "alarms",
+    "storage"
+  ],
+  "incognito": "not_allowed",
+  "minimum_chrome_version": "120",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "DPAD Tabs",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "popup.html",
+    "open_in_tab": true
+  }
+}

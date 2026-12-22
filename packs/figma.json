@@ -1,0 +1,41 @@
+{
+  "name": "Figma",
+  "apps": ["figma"],
+  "about": "Tools, layout and zoom in Figma Design. Keys are the defaults on a US keyboard. Single keys work while you are not typing text.",
+  "page": {
+    "name": "Figma",
+    "icon": "palette",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Figma.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Move", "x": 0, "y": 0, "w": 1, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "v"}}},
+      {"kind": "button", "label": "Frame", "x": 1, "y": 0, "w": 1, "h": 1, "icon": "maximize", "action": {"id": "key.shortcut", "args": {"keys": "f"}}},
+      {"kind": "button", "label": "Rectangle", "x": 2, "y": 0, "w": 1, "h": 1, "icon": "desktop", "action": {"id": "key.shortcut", "args": {"keys": "r"}}},
+      {"kind": "button", "label": "Text", "x": 3, "y": 0, "w": 1, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "t"}}},
+      {"kind": "button", "label": "Pen", "x": 4, "y": 0, "w": 1, "h": 1, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "p"}}},
+      {"kind": "button", "label": "Hand", "x": 5, "y": 0, "w": 1, "h": 1, "icon": "trackpad", "action": {"id": "key.shortcut", "args": {"keys": "h"}}},
+      {"kind": "button", "label": "Ellipse", "x": 6, "y": 0, "w": 1, "h": 1, "icon": "clock", "action": {"id": "key.shortcut", "args": {"keys": "o"}}},
+      {"kind": "button", "label": "Line", "x": 7, "y": 0, "w": 1, "h": 1, "icon": "minimize", "action": {"id": "key.shortcut", "args": {"keys": "l"}}},
+      {"kind": "button", "label": "Auto layout", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "sliders", "action": {"id": "key.shortcut", "args": {"keys": "shift+a"}}},
+      {"kind": "button", "label": "Component", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+k"}}},
+      {"kind": "button", "label": "Frame it", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "maximize", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+g"}}},
+      {"kind": "button", "label": "Group", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+g"}}},
+      {"kind": "button", "label": "Align left", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "snap-left", "action": {"id": "key.shortcut", "args": {"keys": "alt+a"}}},
+      {"kind": "button", "label": "Align right", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "alt+d"}}},
+      {"kind": "button", "label": "Align top", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "alt+w"}}},
+      {"kind": "button", "label": "Align bottom", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "alt+s"}}},
+      {"kind": "button", "label": "Zoom to fit", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "zoom-reset", "action": {"id": "key.shortcut", "args": {"keys": "shift+1"}}},
+      {"kind": "button", "label": "To selection", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "shift+2"}}},
+      {"kind": "button", "label": "Zoom out", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "zoom-out", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+minus"}}},
+      {"kind": "button", "label": "Zoom in", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "zoom-in", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "ctrl+plus"}}},
+      {"kind": "button", "label": "Duplicate", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "Detach", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+b"}}},
+      {"kind": "button", "label": "Hide panels", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+backslash"}}},
+      {"kind": "button", "label": "Shortcuts", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "keyboard", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+slash"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Ungroup", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+g"}}},
+      {"kind": "button", "label": "Copy", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+c"}}},
+      {"kind": "button", "label": "Paste", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "paste", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+v"}}}
+    ]
+  }
+}

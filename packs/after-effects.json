@@ -1,0 +1,41 @@
+{
+  "name": "After Effects",
+  "apps": ["after-effects"],
+  "about": "Layers, keyframes and previews in Adobe After Effects. Keys are the defaults on a US keyboard. Single keys work while you are not typing text.",
+  "page": {
+    "name": "AfterFX",
+    "icon": "film",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["AfterFX.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Preview", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "play-pause", "action": {"id": "key.shortcut", "args": {"keys": "space"}}},
+      {"kind": "button", "label": "Frame back", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "arrow-left", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "pageup"}}},
+      {"kind": "button", "label": "Frame on", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "arrow-right", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "pagedown"}}},
+      {"kind": "button", "label": "Go to start", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "previous", "action": {"id": "key.shortcut", "args": {"keys": "home"}}},
+      {"kind": "button", "label": "Position", "x": 0, "y": 1, "w": 1, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "p"}}},
+      {"kind": "button", "label": "Scale", "x": 1, "y": 1, "w": 1, "h": 1, "icon": "maximize", "action": {"id": "key.shortcut", "args": {"keys": "s"}}},
+      {"kind": "button", "label": "Rotation", "x": 2, "y": 1, "w": 1, "h": 1, "icon": "reload", "action": {"id": "key.shortcut", "args": {"keys": "r"}}},
+      {"kind": "button", "label": "Opacity", "x": 3, "y": 1, "w": 1, "h": 1, "icon": "sun", "action": {"id": "key.shortcut", "args": {"keys": "t"}}},
+      {"kind": "button", "label": "Keyframes", "x": 4, "y": 1, "w": 1, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "u"}}},
+      {"kind": "button", "label": "Anchor", "x": 5, "y": 1, "w": 1, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "a"}}},
+      {"kind": "button", "label": "Work start", "x": 6, "y": 1, "w": 1, "h": 1, "icon": "snap-left", "action": {"id": "key.shortcut", "args": {"keys": "b"}}},
+      {"kind": "button", "label": "Work end", "x": 7, "y": 1, "w": 1, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "n"}}},
+      {"kind": "button", "label": "Easy ease", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "gauge", "action": {"id": "key.shortcut", "args": {"keys": "f9"}}},
+      {"kind": "button", "label": "Ease in", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "shift+f9"}}},
+      {"kind": "button", "label": "Ease out", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+f9"}}},
+      {"kind": "button", "label": "Split layer", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+d"}}},
+      {"kind": "button", "label": "Trim start", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "snap-left", "action": {"id": "key.shortcut", "args": {"keys": "alt+lbracket"}}},
+      {"kind": "button", "label": "Trim end", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "alt+rbracket"}}},
+      {"kind": "button", "label": "Duplicate", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "Precompose", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+c"}}},
+      {"kind": "button", "label": "New comp", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+n"}}},
+      {"kind": "button", "label": "New solid", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "palette", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+y"}}},
+      {"kind": "button", "label": "New null", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+shift+y"}}},
+      {"kind": "button", "label": "Render queue", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "cpu", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+m"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Redo", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "redo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+z"}}},
+      {"kind": "button", "label": "Save", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Import", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "folder-open", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+i"}}}
+    ]
+  }
+}

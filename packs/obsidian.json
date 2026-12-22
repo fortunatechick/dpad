@@ -1,0 +1,33 @@
+{
+  "name": "Obsidian",
+  "apps": ["obsidian"],
+  "about": "Notes, links and views in Obsidian, with its default hotkeys. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Obsidian",
+    "icon": "note",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Obsidian.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Palette", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "macro", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+p"}}},
+      {"kind": "button", "label": "Open note", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+o"}}},
+      {"kind": "button", "label": "New note", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+n"}}},
+      {"kind": "button", "label": "Search all", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+f"}}},
+      {"kind": "button", "label": "Read or edit", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "book", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "Rename", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "f2"}}},
+      {"kind": "button", "label": "New tab", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "tab-new", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+t"}}},
+      {"kind": "button", "label": "Reopen tab", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "reload", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+t"}}},
+      {"kind": "button", "label": "Previous tab", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+tab"}}},
+      {"kind": "button", "label": "Next tab", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+tab"}}},
+      {"kind": "button", "label": "First tab", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "previous", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+1"}}},
+      {"kind": "button", "label": "Last tab", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "next", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+9"}}},
+      {"kind": "button", "label": "Top of note", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+home"}}},
+      {"kind": "button", "label": "End of note", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "arrow-down", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+end"}}},
+      {"kind": "button", "label": "Delete line", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+k"}}},
+      {"kind": "button", "label": "Select all", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "select-all", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+a"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Redo", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "redo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+y"}}},
+      {"kind": "button", "label": "Copy", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+c"}}},
+      {"kind": "button", "label": "Paste", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "paste", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+v"}}}
+    ]
+  }
+}

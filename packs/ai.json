@@ -1,0 +1,34 @@
+{
+  "name": "AI assistants",
+  "apps": ["chatgpt", "claude", "copilot"],
+  "about": "Opens assistants in the browser and types ready questions into the box you clicked. Quick ChatGPT needs the ChatGPT app running.",
+  "focus": false,
+  "page": {
+    "name": "AI",
+    "icon": "star",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["ChatGPT.exe", "Claude.exe", "Copilot.exe"],
+    "tiles": [
+      {"kind": "button", "label": "ChatGPT", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "chat", "action": {"id": "app.open", "args": {"kind": "url", "target": "https://chatgpt.com/"}}},
+      {"kind": "button", "label": "Claude", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "star", "action": {"id": "app.open", "args": {"kind": "url", "target": "https://claude.ai/"}}},
+      {"kind": "button", "label": "Gemini", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "star", "action": {"id": "app.open", "args": {"kind": "url", "target": "https://gemini.google.com/"}}},
+      {"kind": "button", "label": "Copilot", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "globe", "action": {"id": "app.open", "args": {"kind": "url", "target": "https://copilot.microsoft.com/"}}},
+      {"kind": "button", "label": "Copy", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+c"}}},
+      {"kind": "button", "label": "Paste", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "paste", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+v"}}},
+      {"kind": "button", "label": "Send", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "enter", "action": {"id": "key.shortcut", "args": {"keys": "enter"}}},
+      {"kind": "button", "label": "New line", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "shift+enter"}}},
+      {"kind": "button", "label": "Summarise", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "text", "action": {"id": "text.type", "args": {"text": "Summarise this in five short points:"}}},
+      {"kind": "button", "label": "Explain", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "book", "action": {"id": "text.type", "args": {"text": "Explain this in simple words, with an example:"}}},
+      {"kind": "button", "label": "Fix writing", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "note", "action": {"id": "text.type", "args": {"text": "Correct the spelling and grammar, and keep my style:"}}},
+      {"kind": "button", "label": "Shorter", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "minimize", "action": {"id": "text.type", "args": {"text": "Make this half as long and keep the main points:"}}},
+      {"kind": "button", "label": "Translate", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "globe", "action": {"id": "text.type", "args": {"text": "Translate this into English:"}}},
+      {"kind": "button", "label": "Reply", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "mail", "action": {"id": "text.type", "args": {"text": "Write a short, friendly reply to this:"}}},
+      {"kind": "button", "label": "Explain code", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "code", "action": {"id": "text.type", "args": {"text": "Explain what this code does, step by step:"}}},
+      {"kind": "button", "label": "Ideas", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "sun", "action": {"id": "text.type", "args": {"text": "Give me ten different ideas for:"}}},
+      {"kind": "button", "label": "Quick ChatGPT", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "alt+space"}}},
+      {"kind": "button", "label": "Dictate", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "mic", "action": {"id": "key.shortcut", "args": {"keys": "win+h"}}},
+      {"kind": "button", "label": "Snip", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "screenshot-area", "action": {"id": "screenshot.area"}},
+      {"kind": "button", "label": "Undo", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}}
+    ]
+  }
+}

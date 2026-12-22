@@ -1,0 +1,33 @@
+{
+  "name": "PowerPoint",
+  "apps": ["powerpoint"],
+  "about": "Building slides in PowerPoint on the desktop. For showing them, add the Presenter page. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "PowerPoint",
+    "icon": "desktop",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["POWERPNT.EXE"],
+    "tiles": [
+      {"kind": "button", "label": "New slide", "x": 0, "y": 0, "w": 2, "h": 2, "icon": "plus", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+m"}}},
+      {"kind": "button", "label": "Duplicate", "x": 2, "y": 0, "w": 2, "h": 2, "icon": "copy", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "Start show", "x": 4, "y": 0, "w": 2, "h": 2, "icon": "play", "action": {"id": "key.shortcut", "args": {"keys": "f5"}}},
+      {"kind": "button", "label": "From here", "x": 6, "y": 0, "w": 2, "h": 2, "icon": "play", "action": {"id": "key.shortcut", "args": {"keys": "shift+f5"}}},
+      {"kind": "button", "label": "Bold", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+b"}}},
+      {"kind": "button", "label": "Italic", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+i"}}},
+      {"kind": "button", "label": "Smaller text", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "zoom-out", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+comma"}}},
+      {"kind": "button", "label": "Larger text", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "zoom-in", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+period"}}},
+      {"kind": "button", "label": "Align left", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "snap-left", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+l"}}},
+      {"kind": "button", "label": "Centre", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "minimize", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "Align right", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}},
+      {"kind": "button", "label": "Link", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "link", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}},
+      {"kind": "button", "label": "Group", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+g"}}},
+      {"kind": "button", "label": "Ungroup", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+g"}}},
+      {"kind": "button", "label": "Underline", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "text", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+u"}}},
+      {"kind": "button", "label": "Print", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "file", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+p"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Redo", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "redo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+y"}}},
+      {"kind": "button", "label": "Find", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "search", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+f"}}},
+      {"kind": "button", "label": "Save", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}}
+    ]
+  }
+}

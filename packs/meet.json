@@ -1,0 +1,27 @@
+{
+  "name": "Google Meet",
+  "apps": ["google-meet"],
+  "about": "Meeting controls for Google Meet in a browser. The meeting tab has to be in front. Single keys work while you are not typing text.",
+  "focus": false,
+  "page": {
+    "name": "Meet",
+    "icon": "video",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": [],
+    "tiles": [
+      {"kind": "button", "label": "Mute", "x": 0, "y": 0, "w": 4, "h": 2, "icon": "mic-off", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "Camera", "x": 4, "y": 0, "w": 4, "h": 2, "icon": "camera", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "Raise hand", "x": 0, "y": 2, "w": 2, "h": 2, "icon": "emoji", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+h"}}},
+      {"kind": "button", "label": "Captions", "x": 2, "y": 2, "w": 2, "h": 2, "icon": "captions", "action": {"id": "key.shortcut", "args": {"keys": "c"}}},
+      {"kind": "button", "label": "Chat", "x": 4, "y": 2, "w": 2, "h": 2, "icon": "chat", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+c"}}},
+      {"kind": "button", "label": "People", "x": 6, "y": 2, "w": 2, "h": 2, "icon": "more", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+alt+p"}}},
+      {"kind": "button", "label": "Mic on this PC", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "mic", "action": {"id": "mic.toggle"}, "stateKey": "mic.muted"},
+      {"kind": "button", "label": "Mute sound", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "volume-off", "action": {"id": "audio.mute.toggle"}, "stateKey": "audio.muted"},
+      {"kind": "button", "label": "Keep awake", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "coffee", "action": {"id": "system.keepAwake.toggle"}, "stateKey": "system.keepAwake"},
+      {"kind": "button", "label": "Full screen", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "fullscreen", "action": {"id": "window.fullscreen"}},
+      {"kind": "slider", "label": "Volume", "x": 0, "y": 5, "w": 3, "h": 1, "icon": "volume", "stateKey": "audio.volume"},
+      {"kind": "button", "label": "Open Meet", "x": 3, "y": 5, "w": 3, "h": 1, "icon": "globe", "action": {"id": "app.open", "args": {"kind": "url", "target": "https://meet.google.com/"}}},
+      {"kind": "button", "label": "Calendar", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "calendar", "action": {"id": "app.open", "args": {"kind": "url", "target": "https://calendar.google.com/"}}}
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Premiere Pro",
+  "apps": ["premiere"],
+  "about": "Cutting, trimming and export in Adobe Premiere Pro. Keys are the defaults on a US keyboard. Single keys work while you are not typing text.",
+  "page": {
+    "name": "Premiere",
+    "icon": "film",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": ["Adobe Premiere Pro.exe"],
+    "tiles": [
+      {"kind": "button", "label": "Reverse", "x": 0, "y": 0, "w": 2, "h": 1, "icon": "back-10", "action": {"id": "key.shortcut", "args": {"keys": "j"}}},
+      {"kind": "button", "label": "Stop", "x": 2, "y": 0, "w": 2, "h": 1, "icon": "pause", "action": {"id": "key.shortcut", "args": {"keys": "k"}}},
+      {"kind": "button", "label": "Forward", "x": 4, "y": 0, "w": 2, "h": 1, "icon": "forward-10", "action": {"id": "key.shortcut", "args": {"keys": "l"}}},
+      {"kind": "button", "label": "Play", "x": 6, "y": 0, "w": 2, "h": 1, "icon": "play-pause", "action": {"id": "key.shortcut", "args": {"keys": "space"}}},
+      {"kind": "button", "label": "Cut here", "x": 0, "y": 1, "w": 2, "h": 1, "icon": "cut", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+k"}}},
+      {"kind": "button", "label": "Trim start", "x": 2, "y": 1, "w": 2, "h": 1, "icon": "snap-left", "action": {"id": "key.shortcut", "args": {"keys": "q"}}},
+      {"kind": "button", "label": "Trim end", "x": 4, "y": 1, "w": 2, "h": 1, "icon": "snap-right", "action": {"id": "key.shortcut", "args": {"keys": "w"}}},
+      {"kind": "button", "label": "Ripple delete", "x": 6, "y": 1, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "shift+delete"}}},
+      {"kind": "button", "label": "Mark in", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "i"}}},
+      {"kind": "button", "label": "Mark out", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "o"}}},
+      {"kind": "button", "label": "Marker", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "pin", "action": {"id": "key.shortcut", "args": {"keys": "m"}}},
+      {"kind": "button", "label": "Snap", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "link", "action": {"id": "key.shortcut", "args": {"keys": "s"}}},
+      {"kind": "button", "label": "Select tool", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "arrow-up", "action": {"id": "key.shortcut", "args": {"keys": "v"}}},
+      {"kind": "button", "label": "Transition", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+d"}}},
+      {"kind": "button", "label": "Audio fade", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "music", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+shift+d"}}},
+      {"kind": "button", "label": "Speed", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "gauge", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+r"}}},
+      {"kind": "button", "label": "Frame back", "x": 0, "y": 4, "w": 2, "h": 1, "icon": "arrow-left", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "left"}}},
+      {"kind": "button", "label": "Frame on", "x": 2, "y": 4, "w": 2, "h": 1, "icon": "arrow-right", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "right"}}},
+      {"kind": "button", "label": "Zoom out", "x": 4, "y": 4, "w": 2, "h": 1, "icon": "zoom-out", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "minus"}}},
+      {"kind": "button", "label": "Zoom in", "x": 6, "y": 4, "w": 2, "h": 1, "icon": "zoom-in", "repeat": true, "action": {"id": "key.shortcut", "args": {"keys": "plus"}}},
+      {"kind": "button", "label": "Undo", "x": 0, "y": 5, "w": 2, "h": 1, "icon": "undo", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+z"}}},
+      {"kind": "button", "label": "Save", "x": 2, "y": 5, "w": 2, "h": 1, "icon": "save", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "Render", "x": 4, "y": 5, "w": 2, "h": 1, "icon": "cpu", "action": {"id": "key.shortcut", "args": {"keys": "enter"}}},
+      {"kind": "button", "label": "Export", "x": 6, "y": 5, "w": 2, "h": 1, "icon": "film", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+m"}}}
+    ]
+  }
+}

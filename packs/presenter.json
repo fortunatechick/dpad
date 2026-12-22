@@ -1,0 +1,26 @@
+{
+  "name": "PowerPoint presenter",
+  "apps": ["powerpoint"],
+  "about": "A clicker for a running PowerPoint slide show, with a timer. Keys are the defaults on a US keyboard.",
+  "page": {
+    "name": "Presenter",
+    "icon": "desktop",
+    "grid": {"cols": 8, "rows": 6},
+    "autoOpen": [],
+    "tiles": [
+      {"kind": "button", "label": "Previous", "x": 0, "y": 0, "w": 4, "h": 2, "icon": "arrow-left", "action": {"id": "key.shortcut", "args": {"keys": "left"}}},
+      {"kind": "button", "label": "Next", "x": 4, "y": 0, "w": 4, "h": 2, "icon": "arrow-right", "action": {"id": "key.shortcut", "args": {"keys": "right"}}},
+      {"kind": "button", "label": "Black screen", "x": 0, "y": 2, "w": 2, "h": 1, "icon": "display-off", "action": {"id": "key.shortcut", "args": {"keys": "b"}}},
+      {"kind": "button", "label": "White screen", "x": 2, "y": 2, "w": 2, "h": 1, "icon": "sun", "action": {"id": "key.shortcut", "args": {"keys": "w"}}},
+      {"kind": "button", "label": "All slides", "x": 4, "y": 2, "w": 2, "h": 1, "icon": "layers", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+s"}}},
+      {"kind": "button", "label": "End show", "x": 6, "y": 2, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "esc"}}},
+      {"kind": "button", "label": "Laser", "x": 0, "y": 3, "w": 2, "h": 1, "icon": "star", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+l"}}},
+      {"kind": "button", "label": "Pen", "x": 2, "y": 3, "w": 2, "h": 1, "icon": "note", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+p"}}},
+      {"kind": "button", "label": "Eraser", "x": 4, "y": 3, "w": 2, "h": 1, "icon": "backspace", "action": {"id": "key.shortcut", "args": {"keys": "ctrl+e"}}},
+      {"kind": "button", "label": "Clear drawing", "x": 6, "y": 3, "w": 2, "h": 1, "icon": "x", "action": {"id": "key.shortcut", "args": {"keys": "e"}}},
+      {"kind": "timer", "label": "Time left", "x": 0, "y": 4, "w": 3, "h": 2, "icon": "timer"},
+      {"kind": "button", "label": "Start show", "x": 3, "y": 4, "w": 3, "h": 2, "icon": "play", "action": {"id": "key.shortcut", "args": {"keys": "f5"}}},
+      {"kind": "button", "label": "From here", "x": 6, "y": 4, "w": 2, "h": 2, "icon": "play", "action": {"id": "key.shortcut", "args": {"keys": "shift+f5"}}}
+    ]
+  }
+}

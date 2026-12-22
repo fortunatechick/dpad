@@ -1,0 +1,10 @@
+/* Goes after the pad's own rules: old layout bugs, and less work for slow iPads. */
+/* Before iOS 11 a percentage height inside a flex item counts as "auto", so the strip is pinned instead. */
+:root #strip{position:absolute;top:0;right:0;bottom:0;left:0;height:auto}
+/* "slow" is set on iPads with less than iOS 13: 512 MB to 1 GB of memory. */
+.slow *{text-shadow:none!important;-webkit-filter:none!important;filter:none!important}
+.slow #strip{will-change:auto}
+.slow .tile,.slow .k,.slow .card{-webkit-transition:none!important;transition:none!important}
+.slow[data-theme=darkroom] .logo,.slow[data-theme=darkroom] .art img,.slow[data-theme=darkroom] .fav img{opacity:.45}
+/* The mixer's rows sit in a wrapper with display:contents, so the list's own gap does not reach them. */
+:root .mx .scroll>div>.item~.item{margin-top:6px}
