@@ -292,7 +292,7 @@ def create_app(win: Any, tabs: Any, *, port: int = C.PORT, name: str = "dpad", s
     async def delete_asset(id: str, anyway: bool = False):
         if id in C.layout_assets(store.layout):
             return JSONResponse({"err": "The layout still uses this picture"}, 409)
-        if not anyway and id in store.pictures():
+        if not anyway and assets.path(id) and id in store.pictures():
             return JSONResponse({"err": "An earlier version of the layout uses this picture", "earlier": True}, 409)
         try:
             return {"ok": True} if assets.remove(id) else JSONResponse({"err": "That picture is already gone"}, 404)
