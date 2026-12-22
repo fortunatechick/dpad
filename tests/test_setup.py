@@ -180,6 +180,18 @@ $after = Get-FolderProblem $root
     assert out == {"before": "inside", "after": ""}
 
 
+def test_started_from_powershell_7(tmp_path, monkeypatch):
+    """PowerShell 7 hands down its own module folders, and its modules do not load in Windows PowerShell."""
+    module = tmp_path / "seven" / "Microsoft.PowerShell.Security"
+    module.mkdir(parents=True)
+    (module / "Microsoft.PowerShell.Security.psd1").write_text(
+        "@{ ModuleVersion = '7.0.0.0'; CompatiblePSEditions = @('Core'); PowerShellVersion = '7.0'; CmdletsToExport = @('Get-Acl') }")
+    inherited = os.environ.get("PSModulePath", "")
+    monkeypatch.setenv("PSModulePath", f"{module.parent};{inherited}")
+    out = ps(tmp_path, "@{ owner = [bool](Get-Acl -LiteralPath $PSScriptRoot).Owner } | ConvertTo-Json -Compress")
+    assert out == {"owner": True}
+
+
 def test_shortcut_keeps_unicode_paths(tmp_path):
     """Saved to a .dat file, so no real shortcut is made."""
     out = ps(tmp_path, r"""

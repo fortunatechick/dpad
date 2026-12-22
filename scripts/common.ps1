@@ -1,5 +1,8 @@
-# Functions shared by install.ps1, update.ps1, uninstall.ps1 and firewall.ps1. Dot-sourcing this changes nothing.
+# Functions shared by install.ps1, update.ps1, uninstall.ps1 and firewall.ps1. Dot-sourcing this changes nothing on the PC.
 # Keep these files plain ASCII: Windows PowerShell 5.1 reads a file without a BOM in the PC's local code page.
+
+# Started from PowerShell 7, this process inherits module folders whose modules do not load here. Look in our own first.
+$env:PSModulePath = "$PSHOME\Modules;$env:PSModulePath"
 
 $MinBuild = 17763                               # Windows 10 1809
 $PythonVersions = '3.13', '3.12', '3.11'        # newest first; requirements.lock.txt has wheels for these
