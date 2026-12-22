@@ -23,7 +23,7 @@ DPAD turns an iPad, old or new, into a touch control pad for your Windows PC. Th
 
 ## Quick start
 
-1. Download DPAD: on this page choose **Code**, then **Download ZIP**. (Or `git clone https://github.com/YOUR-NAME/dpad`.)
+1. Download DPAD: on this page choose **Code**, then **Download ZIP**. (Or `git clone https://github.com/fortunatechick/dpad`.)
 2. Put the files in `%LOCALAPPDATA%\DPAD` (paste that into the File Explorer address bar). Never put them at the top of a drive.
 3. Double-click **install.cmd**. Answer the questions by typing `y`. Say yes to the firewall step, or the iPad cannot connect.
 4. A setup page opens on the PC. Answer its questions, or skip them. It shows a code and an address.
